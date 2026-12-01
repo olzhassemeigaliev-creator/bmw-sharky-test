@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the author | BMW M D-Power Sharky</title>
+    <!-- Tailwind CSS & FontAwesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Подключаем кастомный CSS -->
+    <link rel="stylesheet" href="BMWSharky001.css">
+    <!-- Подключаем JavaScript -->
+    <script src="BMWSharky001.js" defer></script>
+    <style>
+        .sharky-header-blend {
+            background-color: rgba(89, 91, 95, 0.88) !important;
+            backdrop-filter: blur(12px) !important;
+            -webkit-backdrop-filter: blur(12px) !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .sharky-header-blend::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 4px;
+            background-color: rgba(51, 55, 64, 0.92);
+        }
+
+        .sharky-hero {
+            position: relative;
+            min-height: 88vh;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #16181d;
+        }
+
+        .sharky-hero__img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: 0;
+        }
+
+        .sharky-hero__vignette {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(10, 12, 16, 0.56) 0%, rgba(10, 12, 16, 0.34) 55%, rgba(10, 12, 16, 0.68) 100%);
+            z-index: 1;
+        }
+
+        .sharky-hero__content {
+            position: relative;
+            z-index: 2;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 6.5rem 1.5rem 3.5rem;
+            text-align: center;
+        }
+
+        .page-backdrop-photo {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background-image: url('images/100.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.22;
+            pointer-events: none;
+        }
+
+        .page-backdrop-veil {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(180deg, rgba(11, 13, 18, 0.72) 0%, rgba(11, 13, 18, 0.88) 100%);
+            pointer-events: none;
+        }
+
+        .transparent-panel {
+            background-color: rgba(15, 18, 25, 0.62);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .transparent-subpanel {
+            background-color: rgba(15, 18, 25, 0.48);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+    </style>
+</head>
+
+<body class="bg-carbon text-gray-100 font-sans antialiased selection:bg-blue-600 selection:text-white">
+    <div class="page-backdrop-photo" aria-hidden="true"></div>
+    <div class="page-backdrop-veil" aria-hidden="true"></div>
+
+    <!-- Header / Navbar -->
+    <header
+        class="fixed top-0 left-0 right-0 max-w-full box-border z-50 bg-carbon/80 backdrop-blur-md border-b border-gray-800/60">
+        <div
+            class="max-w-7xl mx-auto px-3 md:px-6 min-h-[80px] py-2.5 md:py-0 flex flex-wrap md:flex-nowrap items-center justify-between gap-2 md:gap-4">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1 md:flex-initial">
+                <button id="side-nav-open" type="button" aria-label="Открыть боковое меню"
+                    class="w-9 h-9 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white transition-colors shrink-0">
+                    <i class="fa-solid fa-bars text-sm"></i>
+                </button>
+                <a href="BMWSharky001.html" class="flex items-center gap-2.5 min-w-0">
+                    <svg class="w-9 h-9 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="48" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                        <circle cx="50" cy="50" r="32" fill="#000000" stroke="#FFFFFF" stroke-width="2" />
+                        <path d="M50 18 A32 32 0 0 1 82 50 L50 50 Z" fill="#0066B1" />
+                        <path d="M82 50 A32 32 0 0 1 50 82 L50 50 Z" fill="#FFFFFF" />
+                        <path d="M50 82 A32 32 0 0 1 18 50 L50 50 Z" fill="#0066B1" />
+                        <path d="M18 50 A32 32 0 0 1 50 18 L50 50 Z" fill="#FFFFFF" />
+                        <text x="32" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">B</text>
+                        <text x="46" y="11" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">M</text>
+                        <text x="61" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">W</text>
+                    </svg>
+                    <div class="flex flex-col min-w-0">
+                        <span
+                            class="text-[13px] font-extrabold leading-tight tracking-wide text-white truncate sm:whitespace-nowrap">
+                            Project: BMW M D-Power Sharky
+                        </span>
+                        <span
+                            class="text-blue-400 text-[11px] font-mono font-normal leading-tight truncate sm:whitespace-nowrap">
+                            Engineering concept by Olzhas Semeygaliev
+                        </span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- НАВИГАЦИЯ -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="BMWSharky001.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Home</a>
+                <a href="Aboutus.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About us</a>
+                <a href="Models.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Models</a>
+                <a href="Models.html#design"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Specifications</a>
+                <a href="Models.html#engineering"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Engineering</a>
+                <a href="Models.html#contact"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Contact</a>
+                <a href="About-the-author.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About
+                    the author</a>
+            </nav>
+
+            <!-- ПРАВЫЙ БЛОК: ЯЗЫКИ + INITIALIZE CONTACT + МОЛНИЯ ПЛЕЕРА -->
+            <div class="w-full md:w-auto flex items-center justify-end gap-2 md:gap-3 shrink-0">
+                <div
+                    class="flex items-center bg-carbon-card border border-gray-800 rounded p-1 text-xs font-mono shrink-0">
+                    <button id="lang-en" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded bg-blue-600 text-white font-bold shrink-0">EN</button>
+                    <button id="lang-de" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">DE</button>
+                    <button id="lang-ru" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">RU</button>
+                </div>
+
+                <a href="Models.html#contact"
+                    class="hidden md:inline-flex items-center justify-center h-10 px-4 text-xs font-bold uppercase tracking-wider bg-blue-600 hover:bg-blue-500 text-white rounded whitespace-nowrap shrink-0">
+                    Initialize Contact
+                </a>
+
+                <button id="music-toggle" type="button"
+                    class="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white shrink-0"
+                    aria-label="Включить музыку" title="Включить музыку">
+                    <i id="music-icon" class="fa-solid fa-bolt text-base md:text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Затемнение фона при открытом боковом меню -->
+        <div id="side-nav-backdrop" class="bmw-side-backdrop hidden" aria-hidden="true"></div>
+
+        <!-- Выезжающий сбоку навбар (слева) -->
+        <aside id="bmw-side-drawer" class="bmw-side-drawer" aria-label="Боковая навигация">
+            <nav class="bmw-side-drawer__list">
+                <a href="BMWSharky001.html" class="bmw-side-drawer__link">Home</a>
+                <a href="Aboutus.html" class="bmw-side-drawer__link">About us</a>
+                <a href="Models.html" class="bmw-side-drawer__link">Models</a>
+                <a href="Models.html#design" class="bmw-side-drawer__link">Specifications</a>
+                <a href="Models.html#engineering" class="bmw-side-drawer__link">Engineering</a>
+                <a href="Models.html#contact" class="bmw-side-drawer__link">Contact</a>
+                <a href="About-the-author.html" class="bmw-side-drawer__link">About the author</a>
+            </nav>
+        </aside>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Полноширинный герой-баннер со значком M и D-POWER как на главной странице -->
+        <section class="sharky-hero">
+            <img src="images/100.jpg" alt="BMW M D-Power Sharky Concept" class="sharky-hero__img">
+            <div class="sharky-hero__vignette"></div>
+
+            <div class="sharky-hero__content">
+                <h1 id="hero-author-title"
+                    class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight uppercase mb-6 max-w-5xl mx-auto leading-tight text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.9)]">
+                    ABOUT THE AUTHOR
+                </h1>
+
+                <!-- БЛОК С ФИРМЕННЫМ ЛОГОТИПОМ BMW M И ЗНАЧКОМ D-POWER (КАК НА ГЛАВНОЙ СТРАНИЦЕ) -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 my-8">
+                    <div class="flex items-center gap-1.5 drop-shadow-[0_0_20px_rgba(0,0,0,0.8)]">
+                        <div class="w-4 h-16 sm:w-6 sm:h-24 bg-[#0099DA] transform -skew-x-[18deg] rounded-sm"></div>
+                        <div class="w-4 h-16 sm:w-6 sm:h-24 bg-[#003399] transform -skew-x-[18deg] rounded-sm"></div>
+                        <div class="w-4 h-16 sm:w-6 sm:h-24 bg-[#E31B23] transform -skew-x-[18deg] rounded-sm"></div>
+                        <span
+                            class="text-6xl sm:text-8xl font-black italic text-white tracking-tighter ml-1 font-sans drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">M</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-20 bg-white/20"></div>
+                    <div class="flex items-center gap-3 bg-transparent border-0 px-6 py-4">
+                        <a href="#author-blog"
+                            class="flex items-center justify-center bg-transparent border-0 outline-none text-orange-500 text-3xl sm:text-4xl hover:text-orange-400 transition-transform duration-300 hover:scale-110 cursor-pointer"
+                            aria-label="D-Power" title="D-Power">
+                            <i class="fa-solid fa-bolt-lightning animate-pulse"></i>
+                        </a>
+                        <div class="text-left">
+                            <span
+                                class="text-3xl sm:text-5xl font-black tracking-widest uppercase italic bg-gradient-to-r from-white via-red-500 to-yellow-400 bg-clip-text text-transparent drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] block">
+                                D-POWER
+                            </span>
+                            <span
+                                class="text-[10px] sm:text-xs font-mono text-gray-200 tracking-wider block drop-shadow">HIGH-PERFORMANCE
+                                ENGINEERING</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p id="author-quote"
+                    class="text-base sm:text-lg text-gray-200 max-w-3xl mx-auto mt-6 mb-10 font-normal leading-relaxed italic drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+                    «The author of this project is a regular programming student and system administrator, Olzhas
+                    Kazbekovich Semeygaliev, who shares your passion and sincerely cares about what is happening around
+                    Bavarian automotive engineering and BMW production plants.»
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a id="btn-explore-dispatch" href="#author-blog"
+                        class="w-full sm:w-auto px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm tracking-wider uppercase rounded shadow-[0_0_30px_rgba(37,99,235,0.5)] transition-all flex items-center justify-center gap-3">
+                        <span>READ DISPATCH</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a id="btn-contact-author" href="Models.html#contact"
+                        class="w-full sm:w-auto px-8 py-4 bg-black/30 hover:bg-black/50 text-gray-200 border border-gray-700 font-bold text-sm tracking-wider uppercase rounded transition-all flex items-center justify-center gap-3 backdrop-blur-sm">
+                        <span>GET IN TOUCH</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блог и аналитика под баннером -->
+        <div class="max-w-6xl mx-auto px-6 py-16 space-y-12">
+            <section id="author-blog"
+                class="transparent-panel border border-gray-700/60 rounded-2xl p-6 sm:p-10 shadow-2xl space-y-10">
+                <div
+                    class="border-b border-gray-700/70 pb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div>
+                        <span id="blog-kicker"
+                            class="text-blue-400 text-xs font-mono uppercase tracking-widest block mb-2">
+                            AUTHOR'S BLOG • INDUSTRY ANALYSIS • NOVEMBER 2026
+                        </span>
+                        <h2 id="blog-main-title"
+                            class="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-white">
+                            Что происходит с заводами BMW в Германии и немецким автопромом
+                        </h2>
+                    </div>
+                    <span id="blog-author-name"
+                        class="text-sm sm:text-base font-semibold text-gray-200 tracking-wide shrink-0">
+                        Семейгалиев Олжас Казбекович
+                    </span>
+                </div>
+
+                <p id="blog-lead" class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                    Бро, ситуация с заводами BMW в Германии действительно тревожная. Причём речь уже не просто о
+                    снижении продаж. В ноябре 2026 года появились сообщения о перебоях непосредственно на
+                    производственных площадках BMW. Разберём, что происходит.
+                </p>
+
+                <!-- 1 -->
+                <article class="space-y-4 transparent-subpanel border border-gray-700/60 rounded-xl p-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span
+                            class="w-8 h-8 rounded-lg bg-blue-600/25 border border-blue-400/40 text-blue-300 font-mono text-sm flex items-center justify-center shrink-0">1</span>
+                        <span>На трёх заводах BMW возникли проблемы с производством</span>
+                    </h3>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        10 ноября 2026 года Reuters сообщил о проблемах с поставками комплектующих. Затронуты три
+                        предприятия:
+                    </p>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-200 text-sm sm:text-base pl-2">
+                        <li><strong class="text-white">Регенсбург (Regensburg)</strong> — один из крупнейших заводов BMW
+                            в Европе.</li>
+                        <li><strong class="text-white">Лейпциг (Leipzig)</strong> — производство автомобилей BMW.</li>
+                        <li><strong class="text-white">Оксфорд (Oxford)</strong> — британское предприятие, выпускающее
+                            MINI.</li>
+                    </ul>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        Из-за нехватки комплектующих BMW пришлось отменять отдельные рабочие смены и корректировать
+                        производственный график.
+                    </p>
+                    <div class="bg-black/45 border border-gray-700/60 rounded-lg p-4 space-y-2">
+                        <div class="text-xs font-mono uppercase tracking-wider text-blue-300">Особенно показателен
+                            Регенсбург:</div>
+                        <ul class="list-disc list-inside space-y-1 text-gray-200 text-sm pl-2">
+                            <li>около 9 000 сотрудников;</li>
+                            <li>примерно 1 400 автомобилей в день при обычном трёхсменном графике;</li>
+                            <li>в 2025 году выпустил почти 357 000 автомобилей.</li>
+                        </ul>
+                    </div>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        Это не означает, что заводы закрываются. Но перебои уже затрагивают непосредственно
+                        производство. <span class="text-xs font-mono text-blue-300">[MarketScreener UK]</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/001.jpg" alt="Пункт 1 — Роботизированная сборочная линия BMW"
+                                    class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>001.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 1. Роботизированный конвейер сборки автомобилей BMW.
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/002.jpg" alt="Пункт 1 — Линия сборки MINI и BMW"
+                                    class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>002.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 2. Сборочная линия с кузовами MINI и BMW.
+                            </figcaption>
+                        </figure>
+                    </div>
+                </article>
+
+                <!-- 2 -->
+                <article class="space-y-4 transparent-subpanel border border-gray-700/60 rounded-xl p-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span
+                            class="w-8 h-8 rounded-lg bg-blue-600/25 border border-blue-400/40 text-blue-300 font-mono text-sm flex items-center justify-center shrink-0">2</span>
+                        <span>BMW собирается сокращать тысячи сотрудников</span>
+                    </h3>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        В июле 2026 года стало известно о программе сокращения персонала. По информации Reuters:
+                    </p>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-200 text-sm sm:text-base pl-2">
+                        <li>предполагается сокращение примерно 8 000 рабочих мест;</li>
+                        <li>основная цель — административные и инженерно-разработческие подразделения;</li>
+                        <li>программа рассчитана до конца 2027 года;</li>
+                        <li>производственные рабочие непосредственно под эту программу не подпадают.</li>
+                    </ul>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        То есть BMW пытается уменьшить расходы, не разрушая собственные производственные мощности. <span
+                            class="text-xs font-mono text-blue-300">[Reuters]</span>
+                    </p>
+                    <figure class="pt-2">
+                        <div onclick="openModal(this)"
+                            class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer max-w-3xl">
+                            <img src="images/003.jpg" alt="Пункт 2 — Работа на сборочной линии и контроль процессов"
+                                class="w-full h-64 sm:h-80 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                            <div
+                                class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                <span>003.jpg</span>
+                            </div>
+                        </div>
+                        <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                            Фото 3. Сохранение производственных линий при оптимизации офисных и инженерных структур.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- 3 -->
+                <article class="space-y-4 transparent-subpanel border border-gray-700/60 rounded-xl p-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span
+                            class="w-8 h-8 rounded-lg bg-blue-600/25 border border-blue-400/40 text-blue-300 font-mono text-sm flex items-center justify-center shrink-0">3</span>
+                        <span>Китай становится серьёзной проблемой для BMW</span>
+                    </h3>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        Это одна из наиболее серьёзных причин происходящего. Раньше Китай был одним из важнейших рынков
+                        для BMW. Однако сейчас:
+                    </p>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-200 text-sm sm:text-base pl-2">
+                        <li>китайские производители активно развивают собственные премиальные автомобили;</li>
+                        <li>местные покупатели всё чаще выбирают китайские марки;</li>
+                        <li>BMW теряет часть прежних продаж;</li>
+                        <li>конкуренция в сегменте электромобилей усиливается.</li>
+                    </ul>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        По данным Reuters, BMW пришлось во второй раз за пять месяцев пересмотреть прогноз
+                        рентабельности автомобильного подразделения на 2026 год. Прогноз операционной рентабельности был
+                        снижен до диапазона от -0,5% до +0,5%. <span
+                            class="text-xs font-mono text-blue-300">[Investing.com]</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/004.jpg" alt="Пункт 3 — Дилерский центр и зарядная инфраструктура BMW"
+                                    class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>004.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 4. Рынок электромобилей и конкуренция вокруг бренда BMW.
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/005.jpg" alt="Пункт 3 — Световой инспекционный туннель на конвейере"
+                                    class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>005.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 5. Технологическая гонка и контроль качества кузовов.
+                            </figcaption>
+                        </figure>
+                    </div>
+                </article>
+
+                <!-- 4 -->
+                <article class="space-y-4 transparent-subpanel border border-gray-700/60 rounded-xl p-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span
+                            class="w-8 h-8 rounded-lg bg-blue-600/25 border border-blue-400/40 text-blue-300 font-mono text-sm flex items-center justify-center shrink-0">4</span>
+                        <span>Проблемы затрагивают весь немецкий автопром</span>
+                    </h3>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        BMW не единственная компания, испытывающая трудности.
+                    </p>
+
+                    <div class="overflow-x-auto rounded-xl border border-gray-700/70">
+                        <table class="w-full text-left border-collapse text-sm sm:text-base">
+                            <thead>
+                                <tr
+                                    class="bg-black/55 border-b border-gray-700/70 text-blue-300 font-mono text-xs uppercase">
+                                    <th class="py-3.5 px-4">Компания</th>
+                                    <th class="py-3.5 px-4">Что происходит</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-700/60 text-gray-200 bg-black/25">
+                                <tr class="hover:bg-white/5">
+                                    <td class="py-3.5 px-4 font-bold text-white whitespace-nowrap">BMW</td>
+                                    <td class="py-3.5 px-4">Сокращение персонала, снижение прибыли, перебои с
+                                        комплектующими</td>
+                                </tr>
+                                <tr class="hover:bg-white/5">
+                                    <td class="py-3.5 px-4 font-bold text-white whitespace-nowrap">Volkswagen</td>
+                                    <td class="py-3.5 px-4">Масштабная реструктуризация и угроза закрытия отдельных
+                                        предприятий</td>
+                                </tr>
+                                <tr class="hover:bg-white/5">
+                                    <td class="py-3.5 px-4 font-bold text-white whitespace-nowrap">Mercedes-Benz</td>
+                                    <td class="py-3.5 px-4">Сокращение расходов и пересмотр инвестиций</td>
+                                </tr>
+                                <tr class="hover:bg-white/5">
+                                    <td class="py-3.5 px-4 font-bold text-white whitespace-nowrap">Porsche</td>
+                                    <td class="py-3.5 px-4">Перестройка бизнеса и сокращение персонала</td>
+                                </tr>
+                                <tr class="hover:bg-white/5">
+                                    <td class="py-3.5 px-4 font-bold text-white whitespace-nowrap">Bosch</td>
+                                    <td class="py-3.5 px-4">Сокращение рабочих мест</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        21 сентября 2026 года около 175 000 работников немецкого автопрома участвовали в протестах
+                        против сокращений и возможного закрытия предприятий. <span
+                            class="text-xs font-mono text-blue-300">[Белорусское телеграфное агентство]</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/007.jpg" alt="Пункт 4 — Выступление работников у завода Volkswagen"
+                                    class="w-full h-52 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>007.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 6. Акция работников у площадки Volkswagen.
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/008.jpg" alt="Пункт 4 — Шествие работников немецкого автопрома"
+                                    class="w-full h-52 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>008.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 7. Протесты в поддержку рабочих мест в Германии.
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <div onclick="openModal(this)"
+                                class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer">
+                                <img src="images/009.jpg" alt="Пункт 4 — Сборочный цех Mercedes-Benz"
+                                    class="w-full h-52 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                                <div
+                                    class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                    <span>009.jpg</span>
+                                </div>
+                            </div>
+                            <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                                Фото 8. Производственная линия Mercedes-Benz.
+                            </figcaption>
+                        </figure>
+                    </div>
+                </article>
+
+                <!-- 5 -->
+                <article class="space-y-4 transparent-subpanel border border-gray-700/60 rounded-xl p-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span
+                            class="w-8 h-8 rounded-lg bg-blue-600/25 border border-blue-400/40 text-blue-300 font-mono text-sm flex items-center justify-center shrink-0">5</span>
+                        <span>Что это означает для будущего BMW?</span>
+                    </h3>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        Я бы выделил три основных риска:
+                    </p>
+                    <ol class="list-decimal list-inside space-y-1.5 text-gray-200 text-sm sm:text-base pl-2">
+                        <li><strong class="text-white">Производственный:</strong> перебои с комплектующими могут
+                            привести к дальнейшему сокращению выпуска автомобилей.</li>
+                        <li><strong class="text-white">Экономический:</strong> снижение продаж в Китае и высокая
+                            себестоимость производства давят на прибыль.</li>
+                        <li><strong class="text-white">Стратегический:</strong> BMW приходится одновременно
+                            инвестировать в новые технологии, электромобили и сокращать расходы.</li>
+                    </ol>
+                    <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                        Но есть важный момент. На 29 ноября 2026 года нет подтверждения, что BMW собирается закрывать
+                        свои основные немецкие автомобильные заводы. Сейчас речь идёт о реструктуризации, сокращении
+                        персонала и временных производственных перебоях.
+                    </p>
+                    <div class="bg-black/45 border-l-4 border-blue-500 rounded-r-xl p-4 space-y-2">
+                        <div class="font-bold text-white">И ещё один интересный момент</div>
+                        <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                            Я бы особенно внимательно следил за заводами BMW в Мюнхене, Дингольфинге и Регенсбурге. Это
+                            важнейшие производственные площадки компании в Германии. Вопрос теперь не только в том,
+                            сколько автомобилей BMW сможет продавать, но и в том, какую долю производства компания
+                            сохранит именно в Германии в следующие 5–10 лет.
+                        </p>
+                    </div>
+                    <figure class="pt-2">
+                        <div onclick="openModal(this)"
+                            class="group relative rounded-xl overflow-hidden border border-gray-700/70 bg-black/40 cursor-pointer max-w-3xl">
+                            <img src="images/006.jpg" alt="Пункт 5 — Седаны BMW на сборочной линии"
+                                class="w-full h-64 sm:h-80 object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                            <div
+                                class="absolute bottom-3 right-3 bg-black/75 border border-gray-600 text-gray-200 text-xs font-mono px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-magnifying-glass-plus text-blue-400"></i>
+                                <span>006.jpg</span>
+                            </div>
+                        </div>
+                        <figcaption class="text-xs font-mono text-gray-300 mt-2">
+                            Фото 9. Будущее ключевых производственных линий BMW в горизонте 5–10 лет.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- Personal Sign-off -->
+                <div class="bg-blue-950/35 border border-blue-400/35 rounded-2xl p-6 sm:p-8 space-y-3 backdrop-blur-md">
+                    <p id="author-signoff" class="text-gray-100 text-sm sm:text-base leading-relaxed italic">
+                        Если вы вдруг надумаете сделать мой проект — не забудьте про меня, подарите одну такую машину
+                        мне, пожалуйста. С наилучшими пожеланиями, ваш единомышленник <strong
+                            class="text-white not-italic">Семейгалиев Олжас Казбекович</strong>.
+                    </p>
+                    <div class="pt-2 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-blue-300">
+                        <span>BMW M D-POWER SHARKY • AUTHOR DISPATCH</span>
+                        <span>OLZHAS SEMEYGALIEV</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black/65 backdrop-blur-md border-t border-gray-800/70 text-center text-xs text-gray-400">
+        <div class="max-w-7xl mx-auto px-6">
+            <p>© 2026 Engineering Portfolio. Built for high-performance innovation.</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const translations = {
+                en: {
+                    title: 'ABOUT THE AUTHOR',
+                    quote: '“The author of this project is a regular programming student and system administrator, Olzhas Kazbekovich Semeygaliev, who shares your passion and sincerely cares about what is happening around Bavarian automotive engineering and BMW production plants.”',
+                    readDispatch: 'READ DISPATCH',
+                    getInTouch: 'GET IN TOUCH',
+                    blogKicker: "AUTHOR'S BLOG • INDUSTRY ANALYSIS • NOVEMBER 2026",
+                    blogTitle: 'What Is Happening at BMW Plants in Germany and the German Auto Industry',
+                    blogLead: 'The situation around BMW plants in Germany is genuinely concerning—and it goes beyond a simple sales slowdown. In November 2026, reports emerged of disruptions directly at BMW production sites. Let’s break down what is happening.',
+                    authorName: 'Olzhas Kazbekovich Semeygaliev',
+
+                    s1Title: 'Production Issues at Three BMW Plants',
+                    s1P1: 'On November 10, 2026, Reuters reported parts supply issues. Three facilities were affected:',
+                    s1Li1: '<strong class="text-white">Regensburg (Regensburg)</strong> — one of BMW’s largest plants in Europe.',
+                    s1Li2: '<strong class="text-white">Leipzig (Leipzig)</strong> — BMW car manufacturing.',
+                    s1Li3: '<strong class="text-white">Oxford (Oxford)</strong> — the British plant producing MINI.',
+                    s1P2: 'Due to parts shortages, BMW had to cancel certain work shifts and adjust its production schedule.',
+                    s1BoxTitle: 'REGENSBURG IS PARTICULARLY TELLING:',
+                    s1BoxLi1: 'around 9,000 employees;',
+                    s1BoxLi2: 'roughly 1,400 cars per day on a standard three-shift schedule;',
+                    s1BoxLi3: 'produced nearly 357,000 vehicles in 2025.',
+                    s1P3: 'This does not mean the plants are closing. However, disruptions are already directly affecting production. <span class="text-xs font-mono text-blue-300">[MarketScreener UK]</span>',
+                    cap1: 'Photo 1. Robotic BMW car assembly line.',
+                    cap2: 'Photo 2. Assembly line with MINI and BMW bodies.',
+
+                    s2Title: 'BMW Plans to Cut Thousands of Jobs',
+                    s2P1: 'In July 2026, a staff reduction program was announced. According to Reuters:',
+                    s2Li1: 'around 8,000 jobs are planned to be cut;',
+                    s2Li2: 'the main focus is administrative and engineering/R&D divisions;',
+                    s2Li3: 'the program runs through the end of 2027;',
+                    s2Li4: 'production workers are not directly covered by this program.',
+                    s2P2: 'In other words, BMW is trying to cut costs without dismantling its core manufacturing capacity. <span class="text-xs font-mono text-blue-300">[Reuters]</span>',
+                    cap3: 'Photo 3. Preserving production lines while streamlining office and engineering structures.',
+
+                    s3Title: 'China Is Becoming a Major Problem for BMW',
+                    s3P1: 'This is one of the most serious reasons behind what is happening. Previously, China was one of BMW’s most important markets. However, now:',
+                    s3Li1: 'Chinese automakers are actively developing their own premium vehicles;',
+                    s3Li2: 'local buyers are increasingly choosing Chinese brands;',
+                    s3Li3: 'BMW is losing part of its former sales;',
+                    s3Li4: 'competition in the electric vehicle segment is intensifying.',
+                    s3P2: 'According to Reuters, BMW had to revise its 2026 automotive division profitability forecast for the second time in five months. The operating margin forecast was lowered to a range of -0.5% to +0.5%. <span class="text-xs font-mono text-blue-300">[Investing.com]</span>',
+                    cap4: 'Photo 4. The electric vehicle market and competition around the BMW brand.',
+                    cap5: 'Photo 5. Technology race and body quality inspection.',
+
+                    s4Title: 'Problems Are Affecting the Entire German Auto Industry',
+                    s4P1: 'BMW is not the only company facing difficulties.',
+                    thCompany: 'Company',
+                    thWhat: 'What Is Happening',
+                    rowBmw: 'Job cuts, lower profits, parts supply disruptions',
+                    rowVw: 'Large-scale restructuring and risk of closing certain plants',
+                    rowMb: 'Cost cutting and investment review',
+                    rowPorsche: 'Business restructuring and job cuts',
+                    rowBosch: 'Job cuts',
+                    s4P2: 'On September 21, 2026, around 175,000 German auto industry workers took part in protests against layoffs and potential plant closures. <span class="text-xs font-mono text-blue-300">[Belarusian Telegraph Agency]</span>',
+                    cap6: 'Photo 6. Workers’ rally near a Volkswagen site.',
+                    cap7: 'Photo 7. Protests in support of jobs in Germany.',
+                    cap8: 'Photo 8. Mercedes-Benz production line.',
+
+                    s5Title: 'What This Means for BMW’s Future',
+                    s5P1: 'I would highlight three main risks:',
+                    s5Ol1: '<strong class="text-white">Production:</strong> parts supply disruptions could lead to further reductions in vehicle output.',
+                    s5Ol2: '<strong class="text-white">Economic:</strong> falling sales in China and high manufacturing costs are pressuring profits.',
+                    s5Ol3: '<strong class="text-white">Strategic:</strong> BMW has to simultaneously invest in new technologies and electric vehicles while cutting costs.',
+                    s5P2: 'There is an important point, though. As of November 29, 2026, there is no confirmation that BMW plans to close its main German car plants. Right now, it is about restructuring, job cuts, and temporary production disruptions.',
+                    s5BoxTitle: 'And one more interesting point',
+                    s5BoxP: 'I would watch BMW’s plants in Munich, Dingolfing, and Regensburg especially closely. These are the company’s most important manufacturing sites in Germany. The question now is not only how many cars BMW can sell, but also what share of production the company will keep in Germany over the next 5–10 years.',
+                    cap9: 'Photo 9. The future of key BMW production lines over a 5–10 year horizon.',
+
+                    signoff: 'If you ever decide to build my project—don’t forget about me and gift me one of these cars, please. Best regards, your fellow enthusiast <strong class="text-white not-italic">Olzhas Kazbekovich Semeygaliev</strong>.',
+                    dispatchLeft: 'BMW M D-POWER SHARKY • AUTHOR DISPATCH',
+                    dispatchRight: 'OLZHAS SEMEYGALIEV',
+                    footer: '© 2026 BMW M D-Power Sharky. Built for high-performance engineering.'
+                },
+                de: {
+                    title: 'ÜBER DEN AUTOR',
+                    quote: '„Der Autor dieses Projekts ist ein ganz normaler Informatikstudent und Systemadministrator, Olzhas Kazbekovich Semeygaliev, der Ihre Leidenschaft teilt und aufrichtig mitfühlt, was rund um den bayerischen Automobilbau und die BMW-Werke geschieht.“',
+                    readDispatch: 'BERICHT LESEN',
+                    getInTouch: 'KONTAKT AUFNEHMEN',
+                    blogKicker: "AUTHOR'S BLOG • BRANCHENANALYSE • NOVEMBER 2026",
+                    blogTitle: 'Was bei den BMW-Werken in Deutschland und der deutschen Autoindustrie passiert',
+                    blogLead: 'Die Lage rund um die BMW-Werke in Deutschland ist besorgniserregend – und es geht längst nicht mehr nur um sinkende Verkaufszahlen. Im November 2026 gab es Berichte über Störungen direkt an BMW-Produktionsstandorten. Schauen wir uns an, was passiert.',
+                    authorName: 'Olzhas Kazbekovich Semeygaliev',
+
+                    s1Title: 'Produktionsprobleme an drei BMW-Standorten',
+                    s1P1: 'Am 10. November 2026 berichtete Reuters über Probleme bei der Teileversorgung. Betroffen sind drei Werke:',
+                    s1Li1: '<strong class="text-white">Regensburg (Regensburg)</strong> – eines der größten BMW-Werke in Europa.',
+                    s1Li2: '<strong class="text-white">Leipzig (Leipzig)</strong> – Automobilproduktion von BMW.',
+                    s1Li3: '<strong class="text-white">Oxford (Oxford)</strong> – das britische Werk, in dem der MINI gefertigt wird.',
+                    s1P2: 'Wegen fehlender Komponenten musste BMW einzelne Schichten streichen und den Produktionsplan anpassen.',
+                    s1BoxTitle: 'BESONDERS AUFSCHLUSSREICH IST REGENSBURG:',
+                    s1BoxLi1: 'rund 9.000 Beschäftigte;',
+                    s1BoxLi2: 'etwa 1.400 Fahrzeuge pro Tag im regulären Dreischichtbetrieb;',
+                    s1BoxLi3: 'im Jahr 2025 fast 357.000 Fahrzeuge produziert.',
+                    s1P3: 'Das bedeutet nicht, dass die Werke geschlossen werden. Aber die Störungen betreffen bereits unmittelbar die Produktion. <span class="text-xs font-mono text-blue-300">[MarketScreener UK]</span>',
+                    cap1: 'Foto 1. Robotergestützte Montagelinie für BMW-Fahrzeuge.',
+                    cap2: 'Foto 2. Montagelinie mit MINI- und BMW-Karosserien.',
+
+                    s2Title: 'BMW will Tausende Stellen abbauen',
+                    s2P1: 'Im Juli 2026 wurde ein Personalabbauprogramm bekannt. Laut Reuters:',
+                    s2Li1: 'ist der Abbau von rund 8.000 Stellen vorgesehen;',
+                    s2Li2: 'Hauptziel sind Verwaltungs- sowie Entwicklungs- und Ingenieurbereiche;',
+                    s2Li3: 'das Programm läuft bis Ende 2027;',
+                    s2Li4: 'Produktionsmitarbeiter fallen nicht direkt unter dieses Programm.',
+                    s2P2: 'BMW versucht also, Kosten zu senken, ohne die eigenen Produktionskapazitäten zu zerschlagen. <span class="text-xs font-mono text-blue-300">[Reuters]</span>',
+                    cap3: 'Foto 3. Erhalt der Produktionslinien bei Straffung von Büro- und Entwicklungsstrukturen.',
+
+                    s3Title: 'China wird zu einem ernsthaften Problem für BMW',
+                    s3P1: 'Das ist einer der gravierendsten Gründe für die aktuelle Lage. Früher gehörte China zu den wichtigsten Märkten für BMW. Doch jetzt:',
+                    s3Li1: 'entwickeln chinesische Hersteller aktiv eigene Premiumfahrzeuge;',
+                    s3Li2: 'greifen einheimische Käufer immer häufiger zu chinesischen Marken;',
+                    s3Li3: 'verliert BMW einen Teil der früheren Verkäufe;',
+                    s3Li4: 'verschärft sich der Wettbewerb im Segment der Elektroautos.',
+                    s3P2: 'Laut Reuters musste BMW die Gewinnprognose für das Automobilsegment für 2026 zum zweiten Mal innerhalb von fünf Monaten senken. Die Prognose für die operative Marge wurde auf eine Spanne von -0,5 % bis +0,5 % reduziert. <span class="text-xs font-mono text-blue-300">[Investing.com]</span>',
+                    cap4: 'Foto 4. Der Markt für Elektrofahrzeuge und der Wettbewerb rund um die Marke BMW.',
+                    cap5: 'Foto 5. Technologiewettlauf und Qualitätskontrolle der Karosserien.',
+
+                    s4Title: 'Die Probleme betreffen die gesamte deutsche Autoindustrie',
+                    s4P1: 'BMW ist nicht das einzige Unternehmen in Schwierigkeiten.',
+                    thCompany: 'Unternehmen',
+                    thWhat: 'Was passiert',
+                    rowBmw: 'Stellenabbau, sinkende Gewinne, Lieferprobleme bei Komponenten',
+                    rowVw: 'Umfassende Restrukturierung und Gefahr der Schließung einzelner Werke',
+                    rowMb: 'Kostensenkungen und Überprüfung von Investitionen',
+                    rowPorsche: 'Neuausrichtung des Geschäfts und Stellenabbau',
+                    rowBosch: 'Stellenabbau',
+                    s4P2: 'Am 21. September 2026 nahmen rund 175.000 Beschäftigte der deutschen Automobilindustrie an Protesten gegen Entlassungen und mögliche Werksschließungen teil. <span class="text-xs font-mono text-blue-300">[Belarussische Telegraphenagentur]</span>',
+                    cap6: 'Foto 6. Kundgebung von Beschäftigten an einem Volkswagen-Standort.',
+                    cap7: 'Foto 7. Proteste für den Erhalt von Arbeitsplätzen in Deutschland.',
+                    cap8: 'Foto 8. Produktionslinie von Mercedes-Benz.',
+
+                    s5Title: 'Was bedeutet das für die Zukunft von BMW?',
+                    s5P1: 'Ich würde drei Hauptrisiken hervorheben:',
+                    s5Ol1: '<strong class="text-white">Produktion:</strong> Störungen in der Teileversorgung können zu einem weiteren Rückgang der Fahrzeugproduktion führen.',
+                    s5Ol2: '<strong class="text-white">Wirtschaft:</strong> Sinkende Verkäufe in China und hohe Produktionskosten belasten den Gewinn.',
+                    s5Ol3: '<strong class="text-white">Strategie:</strong> BMW muss gleichzeitig in neue Technologien und Elektroautos investieren und Kosten senken.',
+                    s5P2: 'Ein wichtiger Punkt bleibt jedoch: Stand 29. November 2026 gibt es keine Bestätigung, dass BMW seine wichtigsten deutschen Automobilwerke schließen will. Derzeit geht es um Restrukturierung, Stellenabbau und vorübergehende Produktionsstörungen.',
+                    s5BoxTitle: 'Und noch ein interessanter Punkt',
+                    s5BoxP: 'Ich würde die BMW-Werke in München, Dingolfing und Regensburg besonders genau im Blick behalten. Das sind die wichtigsten Produktionsstandorte des Unternehmens in Deutschland. Die Frage lautet inzwischen nicht mehr nur, wie viele Autos BMW verkaufen kann, sondern auch, welchen Produktionsanteil das Unternehmen in den nächsten 5–10 Jahren genau in Deutschland hält.',
+                    cap9: 'Foto 9. Die Zukunft der wichtigsten BMW-Produktionslinien über einen Zeitraum von 5–10 Jahren.',
+
+                    signoff: 'Falls ihr mein Projekt irgendwann umsetzt – vergesst mich nicht und schenkt mir bitte ein Exemplar davon. Mit besten Grüßen, euer Gleichgesinnter <strong class="text-white not-italic">Olzhas Kazbekovich Semeygaliev</strong>.',
+                    dispatchLeft: 'BMW M D-POWER SHARKY • APPELL DES AUTORS',
+                    dispatchRight: 'OLZHAS SEMEYGALIEV',
+                    footer: '© 2026 BMW M D-Power Sharky. Gebaut für Hochleistungstechnik.'
+                },
+                ru: {
+                    title: 'ОБ АВТОРЕ',
+                    quote: '«Автор данного проекта — обычный студент-программист и системный администратор Семейгалиев Олжас Казбекович, который является вашим единомышленником и искренне переживает из-за ситуации, которая сейчас происходит вокруг баварского автопрома и производственных площадок BMW.»',
+                    readDispatch: 'ЧИТАТЬ ОБРАЩЕНИЕ',
+                    getInTouch: 'СВЯЗАТЬСЯ',
+                    blogKicker: 'БЛОГ АВТОРА • АНАЛИТИКА ОТРАСЛИ • НОЯБРЬ 2026',
+                    blogTitle: 'Что происходит с заводами BMW в Германии и немецким автопромом',
+                    blogLead: 'Бро, ситуация с заводами BMW в Германии действительно тревожная. Причём речь уже не просто о снижении продаж. В ноябре 2026 года появились сообщения о перебоях непосредственно на производственных площадках BMW. Разберём, что происходит.',
+                    authorName: 'Семейгалиев Олжас Казбекович',
+
+                    s1Title: 'На трёх заводах BMW возникли проблемы с производством',
+                    s1P1: '10 ноября 2026 года Reuters сообщил о проблемах с поставками комплектующих. Затронуты три предприятия:',
+                    s1Li1: '<strong class="text-white">Регенсбург (Regensburg)</strong> — один из крупнейших заводов BMW в Европе.',
+                    s1Li2: '<strong class="text-white">Лейпциг (Leipzig)</strong> — производство автомобилей BMW.',
+                    s1Li3: '<strong class="text-white">Оксфорд (Oxford)</strong> — британское предприятие, выпускающее MINI.',
+                    s1P2: 'Из-за нехватки комплектующих BMW пришлось отменять отдельные рабочие смены и корректировать производственный график.',
+                    s1BoxTitle: 'ОСОБЕННО ПОКАЗАТЕЛЕН РЕГЕНСБУРГ:',
+                    s1BoxLi1: 'около 9 000 сотрудников;',
+                    s1BoxLi2: 'примерно 1 400 автомобилей в день при обычном трёхсменном графике;',
+                    s1BoxLi3: 'в 2025 году выпустил почти 357 000 автомобилей.',
+                    s1P3: 'Это не означает, что заводы закрываются. Но перебои уже затрагивают непосредственно производство. <span class="text-xs font-mono text-blue-300">[MarketScreener UK]</span>',
+                    cap1: 'Фото 1. Роботизированный конвейер сборки автомобилей BMW.',
+                    cap2: 'Фото 2. Сборочная линия с кузовами MINI и BMW.',
+
+                    s2Title: 'BMW собирается сокращать тысячи сотрудников',
+                    s2P1: 'В июле 2026 года стало известно о программе сокращения персонала. По информации Reuters:',
+                    s2Li1: 'предполагается сокращение примерно 8 000 рабочих мест;',
+                    s2Li2: 'основная цель — административные и инженерно-разработческие подразделения;',
+                    s2Li3: 'программа рассчитана до конца 2027 года;',
+                    s2Li4: 'производственные рабочие непосредственно под эту программу не подпадают.',
+                    s2P2: 'То есть BMW пытается уменьшить расходы, не разрушая собственные производственные мощности. <span class="text-xs font-mono text-blue-300">[Reuters]</span>',
+                    cap3: 'Фото 3. Сохранение производственных линий при оптимизации офисных и инженерных структур.',
+
+                    s3Title: 'Китай становится серьёзной проблемой для BMW',
+                    s3P1: 'Это одна из наиболее серьёзных причин происходящего. Раньше Китай был одним из важнейших рынков для BMW. Однако сейчас:',
+                    s3Li1: 'китайские производители активно развивают собственные премиальные автомобили;',
+                    s3Li2: 'местные покупатели всё чаще выбирают китайские марки;',
+                    s3Li3: 'BMW теряет часть прежних продаж;',
+                    s3Li4: 'конкуренция в сегменте электромобилей усиливается.',
+                    s3P2: 'По данным Reuters, BMW пришлось во второй раз за пять месяцев пересмотреть прогноз рентабельности автомобильного подразделения на 2026 год. Прогноз операционной рентабельности был снижен до диапазона от -0,5% до +0,5%. <span class="text-xs font-mono text-blue-300">[Investing.com]</span>',
+                    cap4: 'Фото 4. Рынок электромобилей и конкуренция вокруг бренда BMW.',
+                    cap5: 'Фото 5. Технологическая гонка и контроль качества кузовов.',
+
+                    s4Title: 'Проблемы затрагивают весь немецкий автопром',
+                    s4P1: 'BMW не единственная компания, испытывающая трудности.',
+                    thCompany: 'Компания',
+                    thWhat: 'Что происходит',
+                    rowBmw: 'Сокращение персонала, снижение прибыли, перебои с комплектующими',
+                    rowVw: 'Масштабная реструктуризация и угроза закрытия отдельных предприятий',
+                    rowMb: 'Сокращение расходов и пересмотр инвестиций',
+                    rowPorsche: 'Перестройка бизнеса и сокращение персонала',
+                    rowBosch: 'Сокращение рабочих мест',
+                    s4P2: '21 сентября 2026 года около 175 000 работников немецкого автопрома участвовали в протестах против сокращений и возможного закрытия предприятий. <span class="text-xs font-mono text-blue-300">[Белорусское телеграфное агентство]</span>',
+                    cap6: 'Фото 6. Акция работников у площадки Volkswagen.',
+                    cap7: 'Фото 7. Протесты в поддержку рабочих мест в Германии.',
+                    cap8: 'Фото 8. Производственная линия Mercedes-Benz.',
+
+                    s5Title: 'Что это означает для будущего BMW?',
+                    s5P1: 'Я бы выделил три основных риска:',
+                    s5Ol1: '<strong class="text-white">Производственный:</strong> перебои с комплектующими могут привести к дальнейшему сокращению выпуска автомобилей.',
+                    s5Ol2: '<strong class="text-white">Экономический:</strong> снижение продаж в Китае и высокая себестоимость производства давят на прибыль.',
+                    s5Ol3: '<strong class="text-white">Стратегический:</strong> BMW приходится одновременно инвестировать в новые технологии, электромобили и сокращать расходы.',
+                    s5P2: 'Но есть важный момент. На 29 ноября 2026 года нет подтверждения, что BMW собирается закрывать свои основные немецкие автомобильные заводы. Сейчас речь идёт о реструктуризации, сокращении персонала и временных производственных перебоях.',
+                    s5BoxTitle: 'И ещё один интересный момент',
+                    s5BoxP: 'Я бы особенно внимательно следил за заводами BMW в Мюнхене, Дингольфинге и Регенсбурге. Это важнейшие производственные площадки компании в Германии. Вопрос теперь не только в том, сколько автомобилей BMW сможет продавать, но и в том, какую долю производства компания сохранит именно в Германии в следующие 5–10 лет.',
+                    cap9: 'Фото 9. Будущее ключевых производственных линий BMW в горизонте 5–10 лет.',
+
+                    signoff: 'Если вы вдруг надумаете сделать мой проект — не забудьте про меня, подарите пожалуйста одну такую машину мне. С наилучшими пожеланиями, ваш единомышленник <strong class="text-white not-italic">Семейгалиев Олжас Казбекович</strong>.',
+                    dispatchLeft: 'BMW M D-POWER SHARKY • ОБРАЩЕНИЕ АВТОРА',
+                    dispatchRight: 'СЕМЕЙГАЛИЕВ ОЛЖАС   ',
+                    footer: '© 2026 BMW M D-Power Sharky. Создано для мощной инженерии.'
+                }
+            };
+
+            function setText(el, val) {
+                if (el && val !== undefined) el.textContent = val;
+            }
+            function setHtml(el, val) {
+                if (el && val !== undefined) el.innerHTML = val;
+            }
+
+            function applyLang(lang) {
+                const validLang = ['en', 'de', 'ru'].includes(lang) ? lang : 'ru';
+                const t = translations[validLang] || translations.ru;
+                document.documentElement.lang = validLang;
+
+                try {
+                    localStorage.setItem('sharky_lang', validLang);
+                    localStorage.setItem('sharkyLang', validLang);
+                } catch (_) { }
+
+                setText(document.getElementById('hero-author-title'), t.title);
+                setText(document.getElementById('author-quote'), t.quote);
+
+                const btnRead = document.getElementById('btn-explore-dispatch');
+                const btnContact = document.getElementById('btn-contact-author');
+                if (btnRead && btnRead.firstElementChild) setText(btnRead.firstElementChild, t.readDispatch);
+                if (btnContact && btnContact.firstElementChild) setText(btnContact.firstElementChild, t.getInTouch);
+
+                setText(document.getElementById('blog-kicker'), t.blogKicker);
+                setText(document.getElementById('blog-main-title'), t.blogTitle);
+
+                const blogHeaderRow = document.querySelector('#author-blog > div.border-b');
+                if (blogHeaderRow) {
+                    const authorSpan = blogHeaderRow.querySelector(':scope > span');
+                    setText(authorSpan, t.authorName);
+                }
+
+                setText(document.getElementById('blog-lead'), t.blogLead);
+
+                const articles = document.querySelectorAll('#author-blog > article');
+
+                // 1
+                if (articles[0]) {
+                    const a1 = articles[0];
+                    const h3Spans = a1.querySelectorAll(':scope > h3 > span');
+                    setText(h3Spans[1], t.s1Title);
+                    const ps = a1.querySelectorAll(':scope > p');
+                    setText(ps[0], t.s1P1);
+                    setText(ps[1], t.s1P2);
+                    setHtml(ps[2], t.s1P3);
+                    const lis = a1.querySelectorAll(':scope > ul > li');
+                    setHtml(lis[0], t.s1Li1);
+                    setHtml(lis[1], t.s1Li2);
+                    setHtml(lis[2], t.s1Li3);
+                    const box = a1.querySelector(':scope > div.bg-black\\/45');
+                    if (box) {
+                        setText(box.firstElementChild, t.s1BoxTitle);
+                        const boxLis = box.querySelectorAll('ul > li');
+                        setText(boxLis[0], t.s1BoxLi1);
+                        setText(boxLis[1], t.s1BoxLi2);
+                        setText(boxLis[2], t.s1BoxLi3);
+                    }
+                    const caps = a1.querySelectorAll('figcaption');
+                    setText(caps[0], t.cap1);
+                    setText(caps[1], t.cap2);
+                }
+
+                // 2
+                if (articles[1]) {
+                    const a2 = articles[1];
+                    const h3Spans = a2.querySelectorAll(':scope > h3 > span');
+                    setText(h3Spans[1], t.s2Title);
+                    const ps = a2.querySelectorAll(':scope > p');
+                    setText(ps[0], t.s2P1);
+                    setHtml(ps[1], t.s2P2);
+                    const lis = a2.querySelectorAll(':scope > ul > li');
+                    setText(lis[0], t.s2Li1);
+                    setText(lis[1], t.s2Li2);
+                    setText(lis[2], t.s2Li3);
+                    setText(lis[3], t.s2Li4);
+                    setText(a2.querySelector('figcaption'), t.cap3);
+                }
+
+                // 3
+                if (articles[2]) {
+                    const a3 = articles[2];
+                    const h3Spans = a3.querySelectorAll(':scope > h3 > span');
+                    setText(h3Spans[1], t.s3Title);
+                    const ps = a3.querySelectorAll(':scope > p');
+                    setText(ps[0], t.s3P1);
+                    setHtml(ps[1], t.s3P2);
+                    const lis = a3.querySelectorAll(':scope > ul > li');
+                    setText(lis[0], t.s3Li1);
+                    setText(lis[1], t.s3Li2);
+                    setText(lis[2], t.s3Li3);
+                    setText(lis[3], t.s3Li4);
+                    const caps = a3.querySelectorAll('figcaption');
+                    setText(caps[0], t.cap4);
+                    setText(caps[1], t.cap5);
+                }
+
+                // 4
+                if (articles[3]) {
+                    const a4 = articles[3];
+                    const h3Spans = a4.querySelectorAll(':scope > h3 > span');
+                    setText(h3Spans[1], t.s4Title);
+                    const ps = a4.querySelectorAll(':scope > p');
+                    setText(ps[0], t.s4P1);
+                    setHtml(ps[1], t.s4P2);
+                    const ths = a4.querySelectorAll('thead th');
+                    setText(ths[0], t.thCompany);
+                    setText(ths[1], t.thWhat);
+                    const rows = a4.querySelectorAll('tbody tr');
+                    const rowTexts = [t.rowBmw, t.rowVw, t.rowMb, t.rowPorsche, t.rowBosch];
+                    rows.forEach((tr, idx) => {
+                        const tds = tr.querySelectorAll('td');
+                        if (tds[1]) setText(tds[1], rowTexts[idx]);
+                    });
+                    const caps = a4.querySelectorAll('figcaption');
+                    setText(caps[0], t.cap6);
+                    setText(caps[1], t.cap7);
+                    setText(caps[2], t.cap8);
+                }
+
+                // 5
+                if (articles[4]) {
+                    const a5 = articles[4];
+                    const h3Spans = a5.querySelectorAll(':scope > h3 > span');
+                    setText(h3Spans[1], t.s5Title);
+                    const ps = a5.querySelectorAll(':scope > p');
+                    setText(ps[0], t.s5P1);
+                    setText(ps[1], t.s5P2);
+                    const ols = a5.querySelectorAll(':scope > ol > li');
+                    setHtml(ols[0], t.s5Ol1);
+                    setHtml(ols[1], t.s5Ol2);
+                    setHtml(ols[2], t.s5Ol3);
+                    const noteBox = a5.querySelector(':scope > div.bg-black\\/45');
+                    if (noteBox) {
+                        setText(noteBox.firstElementChild, t.s5BoxTitle);
+                        setText(noteBox.querySelector('p'), t.s5BoxP);
+                    }
+                    setText(a5.querySelector('figcaption'), t.cap9);
+                }
+
+                setHtml(document.getElementById('author-signoff'), t.signoff);
+
+                const signoffBox = document.getElementById('author-signoff')?.parentElement;
+                if (signoffBox) {
+                    const bottomSpans = signoffBox.querySelectorAll(':scope > div > span');
+                    setText(bottomSpans[0], t.dispatchLeft);
+                    setText(bottomSpans[1], t.dispatchRight);
+                }
+
+                const footerP = document.querySelector('footer p');
+                setText(footerP, t.footer);
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                const btnEn = document.getElementById('lang-en');
+                const btnDe = document.getElementById('lang-de');
+                const btnRu = document.getElementById('lang-ru');
+
+                if (btnEn) btnEn.addEventListener('click', () => applyLang('en'));
+                if (btnDe) btnDe.addEventListener('click', () => applyLang('de'));
+                if (btnRu) btnRu.addEventListener('click', () => applyLang('ru'));
+
+                let saved = 'ru';
+                try {
+                    saved = localStorage.getItem('sharky_lang') || localStorage.getItem('sharkyLang') || 'ru';
+                } catch (_) { }
+                applyLang(saved);
+            });
+        })();
+    </script>
+</body>
+
+</html>

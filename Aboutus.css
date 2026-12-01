@@ -1,0 +1,78 @@
+#bmw-side-drawer .bmw-side-drawer__link[href*="Aboutus.html"]:hover,
+.bmw-side-drawer .bmw-side-drawer__link[href*="Aboutus.html"]:hover {
+  color: #3b82f6 !important;
+  text-shadow: 0 0 14px#3b82f6 !important;
+}
+/* Убираем рамки и свечение у пунктов внутри бокового меню на Aboutus.html */
+#bmw-side-drawer .bmw-side-drawer__link,
+.bmw-side-drawer .bmw-side-drawer__link,
+#bmw-side-drawer a,
+.bmw-side-drawer a {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+#bmw-side-drawer .bmw-side-drawer__link:hover,
+.bmw-side-drawer .bmw-side-drawer__link:hover,
+#bmw-side-drawer a:hover,
+.bmw-side-drawer a:hover {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Оставляем только сам текст About us салатовым — без рамки */
+#bmw-side-drawer .bmw-side-drawer__link[href*="Aboutus.html"],
+.bmw-side-drawer .bmw-side-drawer__link[href*="Aboutus.html"] {
+  color: #39ff14 !important;
+  text-shadow: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+/* Белый цвет для Contact и About the author в боковом меню на Aboutus.html */
+#bmw-side-drawer .bmw-side-drawer__link[href*="contact"],
+.bmw-side-drawer .bmw-side-drawer__link[href*="contact"],
+#bmw-side-drawer .bmw-side-drawer__link[href*="author"],
+.bmw-side-drawer .bmw-side-drawer__link[href*="author"],
+#bmw-side-drawer .bmw-side-drawer__link[href*="author"] *,
+.bmw-side-drawer .bmw-side-drawer__link[href*="author"] *::before,
+.bmw-side-drawer .bmw-side-drawer__link[href*="author"] *::after {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+#bmw-side-drawer .bmw-side-drawer__link[href*="contact"]:hover,
+.bmw-side-drawer .bmw-side-drawer__link[href*="contact"]:hover,
+#bmw-side-drawer .bmw-side-drawer__link[href*="author"]:hover,
+.bmw-side-drawer .bmw-side-drawer__link[href*="author"]:hover {
+  color: #e5e7eb !important;
+  text-shadow: none !important;
+}
+
+
+/* Делаем Contact и About the author салатовыми без рамок и свечения на Aboutus.html */
+header nav a:nth-last-child(-n+2),
+header nav a:nth-last-child(-n+2):hover,
+header nav a:nth-last-child(-n+2):focus,
+header nav a:nth-last-child(-n+2)::before,
+header nav a:nth-last-child(-n+2)::after,
+header nav a:nth-last-child(-n+2) *,
+header nav a:nth-last-child(-n+2) *::before,
+header nav a:nth-last-child(-n+2) *::after {
+  color: #39ff14 !important;
+  border: 0 !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  outline: 0 !important;
+  outline-width: 0 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}

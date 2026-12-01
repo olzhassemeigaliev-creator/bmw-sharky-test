@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The History of BMW | Engineering Portfolio</title>
+    Tailwind CSS & FontAwesome
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="BMWSharky001.css">
+    <link rel="stylesheet" href="Aboutus.css">
+    <script src="BMWSharky001.js" defer></script>
+    <!-- <link rel="stylesheet" href="Models.css"> -->
+    <!-- Общие стили -->д
+
+    <!-- Подключаем JavaScript для модального окна -->
+    <script src="BMWSharky001.js" defer></script>
+    <style>
+        :root {
+            --lime-glow: #39ff14;
+            --lime-soft: #84ff5c;
+        }
+
+        /* 1. Логотип BMW в шапке */
+        header a[href="BMWSharky001.html"] svg {
+            filter: drop-shadow(0 0 8px) !important;
+        }
+
+        header a[href="BMWSharky001.html"] svg circle {
+            stroke: var(--lime-glow) !important;
+        }
+
+        header a[href="BMWSharky001.html"] svg path[fill="#0066B1"] {
+            fill: var(--lime-glow) !important;
+        }
+
+        header a[href="BMWSharky001.html"] svg text {
+            fill: var(--lime-soft) !important;
+        }
+
+        /* 2. Название проекта и подпись автора */
+        header a[href="BMWSharky001.html"] div span:nth-child(1),
+        header a[href="BMWSharky001.html"] div span:nth-child(2) {
+            color: var(--lime-glow) !important;
+            text-shadow: 0 0 8px rgba(57, 255, 20, 0.75) !important;
+        }
+
+        /* 3. Все пункты меню в навбаре */
+        header nav a,
+        #mobile-menu a {
+            color: var(--lime-soft) !important;
+            text-shadow: 0 0 8px rgba(57, 255, 20, 0.65) !important;
+        }
+
+        header nav a:hover,
+        header nav a.nav-active,
+        #mobile-menu a:hover {
+            color: var(--lime-glow) !important;
+            text-shadow: 0 0 12px rgba(57, 255, 20, 0.95) !important;
+        }
+
+        header nav a::after {
+            background-color: var(--lime-glow) !important;
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.95) !important;
+        }
+
+        /* 4. Переключатель языков (EN / DE / RU) */
+        header .bg-carbon-card.border-gray-800 {
+            border-color: rgba(57, 255, 20, 0.45) !important;
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.2) !important;
+        }
+
+        [id^="lang-"] {
+            color: var(--lime-soft) !important;
+            text-shadow: 0 0 6px rgba(57, 255, 20, 0.6) !important;
+        }
+
+        [id^="lang-"].bg-blue-600 {
+            background-color: rgba(57, 255, 20, 0.2) !important;
+            border: 1px solid var(--lime-glow) !important;
+            color: var(--lime-glow) !important;
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.6) !important;
+        }
+
+        /* 5. Кнопка INITIALIZE CONTACT и молния */
+        header a[href$="#contact"] {
+            background-color: rgba(57, 255, 20, 0.15) !important;
+            border: 1px solid var(--lime-glow) !important;
+            color: var(--lime-glow) !important;
+            text-shadow: 0 0 8px rgba(57, 255, 20, 0.8) !important;
+            box-shadow: 0 0 14px rgba(57, 255, 20, 0.45) !important;
+        }
+
+        header a[href$="#contact"]:hover {
+            background-color: var(--lime-glow) !important;
+            color: #090a0f !important;
+            text-shadow: none !important;
+        }
+
+        #music-toggle,
+        #mobile-menu-btn {
+            border-color: var(--lime-glow) !important;
+            color: var(--lime-glow) !important;
+            box-shadow: 0 0 12px rgba(57, 255, 20, 0.55) !important;
+        }
+
+        #music-toggle i,
+        #mobile-menu-btn i {
+            filter: drop-shadow(0 0 6px rgba(57, 255, 20, 0.9)) !important;
+        }
+
+        /* 6. Заголовок "ИСТОРИЯ BMW: ОТ 1916 ГОДА ДО НАШИХ ДНЕЙ" */
+        [data-i18n="subtitle"] {
+            color: var(--lime-soft) !important;
+            text-shadow: 0 0 8px rgba(57, 255, 20, 0.7) !important;
+        }
+
+        [data-i18n="main-title"] {
+            color: var(--lime-glow) !important;
+            text-shadow: 0 0 16px rgba(57, 255, 20, 0.8), 0 0 32px rgba(57, 255, 20, 0.4) !important;
+        }
+    </style>
+</head>
+
+
+
+<body class="bg-carbon text-gray-100 font-sans antialiased selection:bg-blue-600 selection:text-white about-page">
+
+    <!-- Header / Навигация -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-carbon/80 backdrop-blur-md border-b border-gray-800/60">
+        <div
+            class="max-w-7xl mx-auto px-3 md:px-6 min-h-[80px] py-2.5 md:py-0 flex flex-wrap md:flex-nowrap items-center justify-between gap-2 md:gap-4">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1 md:flex-initial">
+                <button id="side-nav-open" type="button" aria-label="Открыть боковое меню"
+                    class="w-9 h-9 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white transition-colors shrink-0">
+                    <i class="fa-solid fa-bars text-sm"></i>
+                </button>
+                <a href="BMWSharky001.html" class="flex items-center gap-2.5 min-w-0">
+                    <svg class="w-9 h-9 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="48" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                        <circle cx="50" cy="50" r="32" fill="#000000" stroke="#FFFFFF" stroke-width="2" />
+                        <path d="M50 18 A32 32 0 0 1 82 50 L50 50 Z" fill="#0066B1" />
+                        <path d="M82 50 A32 32 0 0 1 50 82 L50 50 Z" fill="#FFFFFF" />
+                        <path d="M50 82 A32 32 0 0 1 18 50 L50 50 Z" fill="#0066B1" />
+                        <path d="M18 50 A32 32 0 0 1 50 18 L50 50 Z" fill="#FFFFFF" />
+                        <text x="32" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">B</text>
+                        <text x="46" y="11" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">M</text>
+                        <text x="61" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                            font-family="Arial, sans-serif">W</text>
+                    </svg>
+                    <div class="flex flex-col min-w-0">
+                        <span
+                            class="text-[13px] font-extrabold leading-tight tracking-wide text-white truncate sm:whitespace-nowrap">
+                            Project: BMW M D-Power Sharky
+                        </span>
+                        <span
+                            class="text-blue-400 text-[11px] font-mono font-normal leading-tight truncate sm:whitespace-nowrap">
+                            Engineering concept by Olzhas Semeygaliev
+                        </span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- НАВИГАЦИЯ -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="BMWSharky001.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Home</a>
+                <a href="Aboutus.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About us</a>
+                <a href="Models.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Models</a>
+                <a href="Models.html#design"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Specifications</a>
+                <a href="Models.html#engineering"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Engineering</a>
+                <a href="Models.html#contact"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Contact</a>
+                <a href="About-the-author.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About
+                    the author</a>
+            </nav>
+
+            <!-- ПРАВЫЙ БЛОК: ЯЗЫКИ + INITIALIZE CONTACT + МОЛНИЯ ПЛЕЕРА -->
+            <div class="w-full md:w-auto flex items-center justify-end gap-2 md:gap-3 shrink-0">
+                <div
+                    class="flex items-center bg-carbon-card border border-gray-800 rounded p-1 text-xs font-mono shrink-0">
+                    <button id="lang-en" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded bg-blue-600 text-white font-bold shrink-0">EN</button>
+                    <button id="lang-de" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">DE</button>
+                    <button id="lang-ru" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">RU</button>
+                </div>
+
+                <a href="Models.html#contact"
+                    class="hidden md:inline-flex items-center justify-center h-10 px-4 text-xs font-bold uppercase tracking-wider bg-blue-600 hover:bg-blue-500 text-white rounded whitespace-nowrap shrink-0">
+                    Initialize Contact
+                </a>
+
+                <button id="music-toggle" type="button"
+                    class="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white shrink-0"
+                    aria-label="Включить музыку" title="Включить музыку">
+                    <i id="music-icon" class="fa-solid fa-bolt text-base md:text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Затемнение фона при открытом боковом меню -->
+        <div id="side-nav-backdrop" class="bmw-side-backdrop hidden" aria-hidden="true"></div>
+
+        <!-- Выезжающий сбоку навбар (слева) -->
+        <aside id="bmw-side-drawer" class="bmw-side-drawer" aria-label="Боковая навигация">
+            <nav class="bmw-side-drawer__list">
+                <a href="BMWSharky001.html" class="bmw-side-drawer__link">Home</a>
+                <a href="Aboutus.html" class="bmw-side-drawer__link">About us</a>
+                <a href="Models.html" class="bmw-side-drawer__link">Models</a>
+                <a href="Models.html#design" class="bmw-side-drawer__link">Specifications</a>
+                <a href="Models.html#engineering" class="bmw-side-drawer__link">Engineering</a>
+                <a href="Models.html#contact" class="bmw-side-drawer__link">Contact</a>
+                <a href="About-the-author.html" class="bmw-side-drawer__link">About the author</a>
+            </nav>
+        </aside>
+    </header>
+    <!-- Отступ сверху для фиксированного хедера -->
+    <div class="pt-28"></div>
+
+    <!-- Секция истории BMW -->
+    <section class="py-16 bg-carbon-card">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16 text-center md:text-left">
+                <span class="text-blue-500 text-xs font-mono uppercase tracking-widest block mb-2"
+                    data-i18n="subtitle">History & Heritage</span>
+                <h1 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-white mb-4"
+                    data-i18n="main-title">The History of BMW: From 1916 to the Present Day</h1>
+                <p class="text-gray-400 max-w-3xl text-sm sm:text-base leading-relaxed" data-i18n="main-desc">
+                    Explore the evolution of Bavarian engineering excellence — from aircraft engines to iconic racing
+                    sports cars and high-performance electric vehicles.
+                </p>
+            </div>
+        </div>
+
+        <div class="space-y-12">
+            <!-- 1. 1916 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1916</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t1">1. The Founding of BMW — 1916
+                    </h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a1">
+                        The history of BMW began on March 7, 1916, in Munich, Germany.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a2">
+                        However, there is an interesting fact: BMW did not originally manufacture cars. The company
+                        emerged from businesses associated with aviation.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a3">
+                        One of the key figures in BMW's early history was engineer Karl Rapp, who specialized in
+                        engine manufacturing. Another important figure was aircraft designer Gustav Otto.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a4">
+                        In 1917, Rapp Motorenwerke was renamed Bayerische Motoren Werke — BMW.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a5">
+                        What does BMW stand for?
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a6">
+                        Bayerische Motoren Werke translates from German as "Bavarian Motor Works."
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a7">
+                        In its early years, the company specialized in aircraft engines, which were in high demand
+                        during World War I.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a8">
+                        Karl Rapp (1882–1962) — German engineer and entrepreneur, one of the main founders of Rapp
+                        Motorenwerke (which was later renamed BMW).
+                        Part of his name and years of life are visible on the left.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a9">
+                        Max Friz (1883–1966) — prominent automotive and aviation engineer, designer of the legendary
+                        BMW IIIa aero engine.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a10">
+                        Franz Josef Popp (1886–1954) — first general director (managing director) of BMW, who played
+                        a key role in its establishment and development.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d1-a11">
+                        Source: Official BMW Group History.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw1-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw1-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw1-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 1917 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1917</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t2">2. The BMW Logo — 1917
+                    </h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b1">
+                        The famous circular BMW logo appeared in 1917.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b2">
+                        It consists of:
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b3">
+                        • A black outer ring.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b4">
+                        • The letters BMW.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b5">
+                        • Blue and white segments.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b6">
+                        The blue and white colors are associated with the flag of Bavaria, the German region
+                        where
+                        the company originated.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b7">
+                        There is a popular belief that the logo represents a spinning airplane propeller. This
+                        interpretation became widespread through advertising materials in the late 1920s.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d2-b8">
+                        However, the original design was based on a circular emblem featuring the colors of
+                        Bavaria.
+                    </p>
+
+
+
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw2-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw2-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw2-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. 1923 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1923</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t3">3. BMW's First Motorcycle
+                        —
+                        1923</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c1">
+                        In 1923, BMW introduced its first motorcycle, the BMW R 32.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c2">
+                        The motorcycle was designed by engineer Max Friz.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c3">
+                        It featured a two-cylinder boxer engine and a shaft-drive transmission.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c4">
+                        Why is this important?
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c5">
+                        BMW continues to manufacture motorcycles today. Boxer engines and shaft drives have
+                        become
+                        distinctive features of many BMW Motorrad models.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d3-c6">
+                        This marked the beginning of the company's development not only as an aircraft engine
+                        manufacturer but also as a motorcycle producer.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw3-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw3-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw3-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 1928 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1928</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t4">4. BMW Begins
+                        Manufacturing
+                        Cars — 1928</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d1">
+                        In 1928, BMW entered the automotive market by acquiring the Fahrzeugfabrik Eisenach
+                        automobile company.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d2">
+                        Initially, the company produced small cars based on the Austin Seven design.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d3">
+                        One of its first models was the BMW 3/15, also known as the Dixi.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d4">
+                        In 1932, BMW introduced its own development, the BMW 3/20.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d5">
+                        Then, in 1936, the legendary BMW 328 was introduced.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d6">
+                        It was a lightweight sports car that achieved considerable success in racing
+                        competitions.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d4-d7">
+                        BMW gradually established a reputation as a manufacturer of cars that combined
+                        engineering
+                        innovation, a sporty character, and impressive technical performance.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw4-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw4-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw4-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. 1939-1950s -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-red-600/20 border border-red-500/40 text-red-400 text-xs font-mono rounded">1939–1950s</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t5">5. World War II & Crisis
+                        —
+                        1939–1950s</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e1">
+                        During World War II, BMW actively manufactured aircraft engines for German military
+                        aviation.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e2">
+                        The company also used forced labor, including prisoners from concentration camps. This
+                        remains one of the darkest and most tragic chapters in its history.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e3">
+                        After the war ended, BMW's factories faced severe difficulties. Some factory equipment
+                        was
+                        dismantled, and production was restricted.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e4">
+                        The company had to rebuild its operations almost from scratch.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e5">
+                        In 1948, BMW resumed motorcycle production with the introduction of the BMW R 24.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e6">
+                        In 1951, the BMW 501 appeared as the company's first post-war passenger car.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d5-e7">
+                        However, expensive cars did not sell well enough, and by the end of the 1950s, BMW was
+                        on
+                        the verge of financial collapse.
+                    </p>
+
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw5-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw5-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw5-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. 1959 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1959</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t6">6. BMW Escapes Bankruptcy
+                        —
+                        1959</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f1">
+                        By the late 1950s, BMW's financial situation had become critical.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f2">
+                        Daimler-Benz proposed a plan to take over BMW. However, at the shareholders' meeting on
+                        December 9, 1959, the proposal was rejected.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6">
+                        Industrialist Herbert Quandt played a crucial role in saving the company by increasing
+                        his
+                        stake in BMW and supporting its continued development.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f3">
+                        BMW then began producing more affordable and promising vehicles.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f4">
+                        The real turning point was the introduction of the Neue Klasse series.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f5">
+                        In 1961, the BMW 1500 was introduced. This sporty four-door sedan helped the company
+                        return
+                        to sustainable growth
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d6-f6">
+                        This era laid the foundation for BMW's modern identity.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw6-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw6-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw6-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. 1972 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1972</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t7">7. The Birth of BMW M —
+                        1972
+                    </h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g1">
+                        For fans of powerful BMW cars, this is one of the most exciting moments in the brand's
+                        history.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g2">
+                        In 1972, BMW established BMW Motorsport GmbH, which later became the foundation of
+                        today's
+                        BMW M GmbH.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g3">
+                        Its original purpose was to prepare cars for motorsport competitions.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g4">
+                        One of its famous racing cars was the BMW 3.0 CSL.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g5">
+                        In 1978, the BMW M1 was introduced. It was a mid-engined sports car developed using
+                        racing
+                        technology.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g6">
+                        Later, several models became legends:
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g7">
+                        • BMW M3 E30 — a sports car that became famous in touring car racing.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g8">
+                        • BMW M5 E28 — one of the pioneers of the high-performance sports sedan category.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g9">
+                        • BMW M3 E46 — a model that many enthusiasts consider one of the best M3 generations.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d7-g10">
+                        The main idea behind BMW M is to create cars suitable for everyday roads while offering
+                        the
+                        technology and character of sports cars.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw7-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw7-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw7-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. 1980s-2000s -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">1980s–2000s</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t8">8. Global Premium Brand —
+                        1980s–2000s</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h1">
+                        Over the following decades, BMW strengthened its position in the global automotive
+                        market.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h2">
+                        Several model families became particularly important.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h3">
+                        BMW 3 Series
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h4">
+                        Compact sports sedans designed to deliver an enjoyable driving experience.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h5">
+                        BMW 5 Series
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h6">
+                        Business sedans combining comfort, performance, and modern technology.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h7">
+                        BMW 7 Series
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h8">
+                        Flagship vehicles focused on luxury and advanced engineering.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h9">
+                        BMW X5
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h10">
+                        In 1999, BMW introduced the first-generation X5. The company called it a Sports Activity
+                        Vehicle, combining the comfort of a passenger car with the capabilities of an SUV.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h11">
+                        In 1994, BMW acquired the British Rover Group. In 2000, it sold most of the acquired
+                        assets
+                        while retaining the MINI brand.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h12">
+                        In 1998, BMW acquired the rights to the Rolls-Royce brand for passenger cars. Full
+                        control
+                        of Rolls-Royce Motor Cars passed to BMW at the end of 2002.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h13">
+                        Today, BMW Group includes the BMW, MINI, and Rolls-Royce brands, as well as the BMW
+                        Motorrad
+                        motorcycle division.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d8-h14">
+                        Source: Official BMW Group History.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw8-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw8-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw8-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. 2000s-2020s -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-mono rounded">2000s–2020s</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t9">9. Turbocharged & Hybrid
+                        Era
+                        — 2000s–2020s</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i1">
+                        In the 21st century, BMW began actively developing turbocharged engines, electronic
+                        control
+                        systems, and new transmission technologies.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i2">
+                        Here are several examples:
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i3">
+                        Model Key Feature
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i4">
+                        BMW M3 E92 Naturally aspirated 4.0-liter V8 engine
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i5">
+                        BMW M5 F10 Turbocharged 4.4-liter V8 engine
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i6">
+                        BMW M4 G82 Modern sports coupe with an inline-six engine
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i7">
+                        BMW M5 G90 New-generation M5 with a plug-in hybrid powertrain
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i8">
+                        Modern M models have become significantly more powerful than their predecessors. At the
+                        same
+                        time, engineers must consider not only performance but also environmental regulations,
+                        safety, and electronic systems.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d9-i9">
+                        BMW is also developing electric vehicles, including the BMW i family.
+                    </p>
+
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw9-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw9-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw9-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+            <!-- 10. 2025-2026 -->
+            <div
+                class="p-6 sm:p-8 bg-carbon border border-gray-800 rounded-xl hover:border-blue-500/50 transition-all grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span
+                        class="inline-block px-3 py-1 bg-yellow-500/20 border border-yellow-500/40 text-yellow-400 text-xs font-mono rounded">2025–2026</span>
+                    <h3 class="text-2xl font-bold text-white uppercase" data-i18n="t10">10. BMW Today —
+                        2025–2026
+                    </h3>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j1">
+                        Today, BMW operates in several areas:
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j2">
+                        • Petrol and diesel vehicles.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j3">
+                        • Plug-in hybrids.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j4">
+                        • Fully electric cars.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j5">
+                        • BMW M performance vehicles.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j6">
+                        • BMW Motorrad motorcycles.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j7">
+                        • Digital technologies and driver-assistance systems.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j8">
+                        In 2025, BMW introduced the first production model of its new generation of Neue Klasse
+                        vehicles: the all-electric BMW iX3.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j9">
+                        This marked an important step toward a new electric vehicle architecture, updated
+                        electronics, and modern digital systems.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j10">
+                        The company aims to preserve the traditional sporty character of its vehicles while
+                        transforming its technology and manufacturing approach.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="d10-j11">
+                        For more information, visit the official BMW Group website.
+                    </p>
+
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-3 gap-3">
+                    <!-- Дописали cursor-pointer и onclick="openModal(this)", а в img поменяли высоту на h-48 -->
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw10-1.jpg" alt="1916 - 1" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw10-2.jpg" alt="1916 - 2" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="overflow-hidden rounded-lg border border-gray-800 bg-gray-900/50 cursor-pointer hover:border-blue-500 transition-all"
+                        onclick="openModal(this)">
+                        <img src="images/bmw10-3.jpg" alt="1916 - 3" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Факты -->
+            <div
+                class="mt-16 p-8 bg-carbon border border-yellow-500/30 rounded-xl shadow-[0_0_30px_rgba(234,179,8,0.1)]">
+                <h3 class="text-2xl font-extrabold uppercase text-yellow-400 mb-6 flex items-center gap-3"
+                    data-i18n="facts-title">
+                    <i class="fa-solid fa-flag-checkered"></i> 5 Interesting Facts About BMW
+                </h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm text-gray-300 font-mono">
+                    <li class="p-4 bg-gray-900/60 rounded border border-gray-800"><b class="text-white block mb-1"
+                            data-i18n="f1-title">1. Aviation Roots:</b> <span data-i18n="f1-desc">BMW began with
+                            aircraft engines long before producing automobiles.</span></li>
+                    <li class="p-4 bg-gray-900/60 rounded border border-gray-800"><b class="text-white block mb-1"
+                            data-i18n="f2-title">2. Near Collapse (1959):</b> <span data-i18n="f2-desc">Herbert
+                            Quandt
+                            saved BMW from a Daimler-Benz takeover.</span></li>
+                    <li class="p-4 bg-gray-900/60 rounded border border-gray-800"><b class="text-white block mb-1"
+                            data-i18n="f3-title">3. Propeller Myth:</b> <span data-i18n="f3-desc">The circular logo
+                            represents Bavaria's state colors, not a propeller.</span></li>
+                    <li class="p-4 bg-gray-900/60 rounded border border-gray-800"><b class="text-white block mb-1"
+                            data-i18n="f4-title">4. Motorsport Origin:</b> <span data-i18n="f4-desc">BMW M was born
+                            to
+                            power championship racing activities.</span></li>
+                    <li class="p-4 bg-gray-900/60 rounded border border-gray-800"><b class="text-white block mb-1"
+                            data-i18n="f5-title">5. Beyond Cars:</b> <span data-i18n="f5-desc">BMW Motorrad
+                            continues a
+                            rich legacy of world-class motorcycles.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Скрипт переключения языков (EN / DE / RU) -->
+    <script>
+        const translations = {
+            en: {
+                "nav-about": "About us", "nav-models": "Models", "nav-specs": "Specifications", "nav-eng": "Engineering", "nav-contact": "Contact", "nav-author": "About the author", "btn-contact": "Initialize Contact",
+                subtitle: "History & Heritage",
+                "main-title": "The History of BMW: From 1916 to the Present Day",
+                "main-desc": "Explore the evolution of Bavarian engineering excellence — from aircraft engines to iconic racing sports cars and high-performance electric vehicles.",
+                t1: "1. The Founding of BMW — 1916",
+                d1: "The history of BMW began on March 7, 1916, in Munich, Germany. Originally, BMW did not manufacture cars; it emerged from aviation engine businesses led by Karl Rapp and aircraft designer Gustav Otto. In 1917, Rapp Motorenwerke was renamed Bayerische Motoren Werke — Bavarian Motor Works.",
+                "d1-a1": "The history of BMW began on March 7, 1916, in Munich, Germany.",
+                "d1-a2": "However, there is an interesting fact: BMW did not originally manufacture cars. The company emerged from businesses associated with aviation.",
+                "d1-a3": "One of the key figures in BMW's early history was engineer Karl Rapp, who specialized in engine manufacturing. Another important figure was aircraft designer Gustav Otto.",
+                "d1-a4": "In 1917, Rapp Motorenwerke was renamed Bayerische Motoren Werke — BMW.",
+                "d1-a5": "What does BMW stand for?",
+                "d1-a6": "Bayerische Motoren Werke translates from German as \"Bavarian Motor Works.\"",
+                "d1-a7": "In its early years, the company specialized in aircraft engines, which were in high demand during World War I.",
+                "d1-a8": "Karl Rapp (1882–1962) — German engineer and entrepreneur, one of the main founders of Rapp Motorenwerke (which was later renamed BMW). Part of his name and years of life are visible on the left.",
+                "d1-a9": "Max Friz (1883–1966) — prominent automotive and aviation engineer, designer of the legendary BMW IIIa aero engine.",
+                "d1-a10": "Franz Josef Popp (1886–1954) — first general director (managing director) of BMW, who played a key role in its establishment and development.",
+                "d1-a11": "Source: Official BMW Group History.",
+
+
+                t2: "2. The BMW Logo — 1917",
+                d2: "The circular logo appeared in 1917 with blue and white segments reflecting the Bavarian state colors. While widely believed to depict a spinning airplane propeller due to 1920s ads, its original foundation was the Bavarian color scheme.",
+                "d2-b1": "The famous circular BMW logo appeared in 1917.",
+                "d2-b2": "It consists of:",
+                "d2-b3": "•	A black outer ring.",
+                "d2-b4": "•	The letters BMW.",
+                "d2-b5": "•	Blue and white segments.",
+                "d2-b6": "The blue and white colors are associated with the flag of Bavaria, the German region where the company originated.",
+                "d2-b7": "There is a popular belief that the logo represents a spinning airplane propeller. This interpretation became widespread through advertising materials in the late 1920s.",
+                "d2-b8": "However, the original design was based on a circular emblem featuring the colors of Bavaria.",
+
+                t3: "3. BMW's First Motorcycle — 1923",
+                d3: "Engineered by Max Friz, the legendary BMW R 32 featured a two-cylinder boxer engine and shaft drive — signature hallmarks that define BMW Motorrad to this day.",
+                "d3-c1": "In 1923, BMW introduced its first motorcycle, the BMW R 32.",
+                "d3-c2": "The motorcycle was designed by engineer Max Friz.",
+                "d3-c3": "It featured a two-cylinder boxer engine and a shaft-drive transmission.",
+                "d3-c4": "Why is this important?",
+                "d3-c5": "BMW continues to manufacture motorcycles today. Boxer engines and shaft drives have become distinctive features of many BMW Motorrad models.",
+                "d3-c6": "This marked the beginning of the company's development not only as an aircraft engine manufacturer but also as a motorcycle producer.",
+
+                t4: "4. BMW Begins Manufacturing Cars — 1928",
+                d4: "By acquiring Fahrzeugfabrik Eisenach, BMW built the 3/15 Dixi. In 1936, BMW unleashed the iconic 328 lightweight sports car, dominating competitive motorsport and establishing its performance pedigree.",
+                "d4-d1": "In 1928, BMW entered the automotive market by acquiring the Fahrzeugfabrik Eisenach automobile company.",
+                "d4-d2": "Initially, the company produced small cars based on the Austin Seven design.",
+                "d4-d3": "One of its first models was the BMW 3/15, also known as the Dixi.",
+                "d4-d4": "In 1932, BMW introduced its own development, the BMW 3/20.",
+                "d4-d5": "Then, in 1936, the legendary BMW 328 was introduced.",
+                "d4-d6": "It was a lightweight sports car that achieved considerable success in racing competitions.",
+                "d4-d7": "BMW gradually established a reputation as a manufacturer of cars that combined engineering innovation, a sporty character, and impressive technical performance.",
+
+                t5: "5. World War II & Crisis — 1939–1950s",
+                d5: "Post-war restructuring brought massive challenges. Despite launching the R 24 motorcycle in 1948 and the 501 sedan in 1951, slow luxury sales placed BMW on the brink of financial collapse by the end of the 1950s.",
+                "d5-e1": "During World War II, BMW actively manufactured aircraft engines for German military aviation.",
+                "d5-e2": "The company also used forced labor, including prisoners from concentration camps. This remains one of the darkest and most tragic chapters in its history.",
+                "d5-e3": "After the war ended, BMW's factories faced severe difficulties. Some factory equipment was dismantled, and production was restricted.",
+                "d5-e4": "The company had to rebuild its operations almost from scratch.",
+                "d5-e5": "In 1948, BMW resumed motorcycle production with the introduction of the BMW R 24.",
+                "d5-e6": "In 1951, the BMW 501 appeared as the company's first post-war passenger car.",
+                "d5-e7": "However, expensive cars did not sell well enough, and by the end of the 1950s, BMW was on the verge of financial collapse.",
+
+                t6: "6. BMW Escapes Bankruptcy — 1959",
+                d6: "Rejecting a Daimler-Benz takeover in 1959, industrialist Herbert Quandt saved BMW. The introduction of the 'Neue Klasse' BMW 1500 in 1961 ushered in sustainable growth and paved the way for modern BMW identity.",
+                "d6-f1": "By the late 1950s, BMW's financial situation had become critical.",
+                "d6-f2": "Daimler-Benz proposed a plan to take over BMW. However, at the shareholders' meeting on December 9, 1959, the proposal was rejected.",
+                "d6-f3": "Industrialist Herbert Quandt played a crucial role in saving the company by increasing his stake in BMW and supporting its continued development.",
+                "d6-f4": "BMW then began producing more affordable and promising vehicles.",
+                "d6-f5": "The real turning point was the introduction of the Neue Klasse series.",
+                "d6-f6": "In 1961, the BMW 1500 was introduced. This sporty four-door sedan helped the company return to sustainable growth.",
+                "d6-f7": "This era laid the foundation for BMW's modern identity.",
+
+                t7: "7. The Birth of BMW M — 1972",
+                d7: "BMW Motorsport GmbH was founded in 1972, creating legendary icons like the 3.0 CSL, M1 mid-engine supercar, M3 E30, M5 E28, and M3 E46 — marrying track performance with everyday road capability.",
+                "d7-g1": "For fans of powerful BMW cars, this is one of the most exciting moments in the brand's history.",
+                "d7-g2": "In 1972, BMW established BMW Motorsport GmbH, which later became the foundation of today's BMW M GmbH.",
+                "d7-g3": "Its original purpose was to prepare cars for motorsport competitions.",
+                "d7-g4": "One of its famous racing cars was the BMW 3.0 CSL.",
+                "d7-g5": "In 1978, the BMW M1 was introduced. It was a mid-engined sports car developed using racing technology.",
+                "d7-g6": "Later, several models became legends:",
+                "d7-g7": "• BMW M3 E30 — a sports car that became famous in touring car racing.",
+                "d7-g8": "• BMW M5 E28 — one of the pioneers of the high-performance sports sedan category.",
+                "d7-g9": "• BMW M3 E46 — a model that many enthusiasts consider one of the best M3 generations.",
+                "d7-g10": "The main idea behind BMW M is to create cars suitable for everyday roads while offering the technology and character of sports cars.",
+
+                t8: "8. Global Premium Brand — 1980s–2000s",
+                d8: "Expanding with the 3, 5, and 7 Series, BMW pioneered the SAV category with the X5 in 1999 and acquired MINI and Rolls-Royce, establishing the modern BMW Group portfolio.",
+                "d8-h1": "Over the following decades, BMW strengthened its position in the global automotive market.",
+                "d8-h2": "Several model families became particularly important.",
+                "d8-h3": "BMW 3 Series: ",
+                "d8-h4": "Compact sports sedans designed to deliver an enjoyable driving experience.",
+                "d8-h5": "BMW 5 Series: ",
+                "d8-h6": "Business sedans combining comfort, performance, and modern technology.",
+                "d8-h7": "BMW 7 Series: ",
+                "d8-h8": "Flagship vehicles focused on luxury and advanced engineering.",
+                "d8-h9": "BMW X5: ",
+                "d8-h10": "In 1999, BMW introduced the first-generation X5. The company called it a Sports Activity Vehicle, combining the comfort of a passenger car with the capabilities of an SUV.",
+                "d8-h11": "In 1994, BMW acquired the British Rover Group. In 2000, it sold most of the acquired assets while retaining the MINI brand.",
+                "d8-h12": "In 1998, BMW acquired the rights to the Rolls-Royce brand for passenger cars. Full control of Rolls-Royce Motor Cars passed to BMW at the end of 2002.",
+                "d8-h13": "Today, BMW Group includes the BMW, MINI, and Rolls-Royce brands, as well as the BMW Motorrad motorcycle division.",
+                "d8-h14": "Source: Official BMW Group History.",
+
+                t9: "9. Turbocharged & Hybrid Era — 2000s–2020s",
+                d9: "From V8 powerhouses like the M3 E92 and M5 F10 to inline-6 M4 G82 and hybrid M5 G90, BMW combines high-output forced induction with electric powertrain innovation.",
+                "d9-i1": "In the 21st century, BMW began actively developing turbocharged engines, electronic control systems, and new transmission technologies.",
+                "d9-i2": "Here are several examples:",
+                "d9-i3": "Model Key Feature",
+                "d9-i4": "BMW M3 E92 — Naturally aspirated 4.0-liter V8 engine",
+                "d9-i5": "BMW M5 F10 — 4.4-liter twin-turbocharged V8 engine",
+                "d9-i6": "BMW M4 G82 — Modern sports coupe with an inline-six engine",
+                "d9-i7": "BMW M5 G90 — New-generation M5 with a plug-in hybrid powertrain",
+                "d9-i8": "Modern M models have become significantly more powerful than their predecessors. At the same time, engineers must consider not only performance but also environmental regulations, safety, and electronic systems.",
+                "d9-i9": "BMW is also developing electric vehicles, including the BMW i family.",
+
+                t10: "10. BMW Today — 2025–2026",
+                d10: "Pioneering the next era with all-electric Neue Klasse architectures like the BMW iX3, advanced telemetry, and high-performance electric drive concepts.",
+                "d10-j1": "Today, BMW operates in several areas:",
+                "d10-j2": "• Petrol and diesel vehicles.",
+                "d10-j3": "• Plug-in hybrids.",
+                "d10-j4": "• Fully electric cars.",
+                "d10-j5": "• BMW M performance vehicles.",
+                "d10-j6": "• BMW Motorrad motorcycles.",
+                "d10-j7": "• Digital technologies and driver-assistance systems.",
+                "d10-j8": "In 2025, BMW introduced the first production model of its new generation of Neue Klasse vehicles: the all-electric BMW iX3.",
+                "d10-j9": "This marked an important step toward a new electric vehicle architecture, updated electronics, and modern digital systems.",
+                "d10-j10": "The company aims to preserve the traditional sporty character of its vehicles while transforming its technology and manufacturing approach.",
+                "d10-j11": "For more information, visit the official BMW Group website.",
+
+                "facts-title": "5 Interesting Facts About BMW",
+                "f1-title": "1. Aviation Roots:", "f1-desc": "BMW began with aircraft engines long before producing automobiles.",
+                "f2-title": "2. Near Collapse (1959):", "f2-desc": "Herbert Quandt saved BMW from a Daimler-Benz takeover.",
+                "f3-title": "3. Propeller Myth:", "f3-desc": "The circular logo represents Bavaria's state colors, not a propeller.",
+                "f4-title": "4. Motorsport Origin:", "f4-desc": "BMW M was born to power championship racing activities.",
+                "f5-title": "5. Beyond Cars:", "f5-desc": "BMW Motorrad continues a rich legacy of world-class motorcycles."
+            },
+            de: {
+                "nav-about": "Über uns", "nav-models": "Modelle", "nav-specs": "Spezifikationen", "nav-eng": "Ingenieurwesen", "nav-contact": "Kontakt", "nav-author": "Über den Autor", "btn-contact": "INITIALIZE CONTACT",
+                subtitle: "Geschichte & Erbe",
+                "main-title": "Die Geschichte von BMW: Von 1916 bis heute",
+                "main-desc": "Entdecken Sie die Evolution bayerischer Ingenieurskunst — von Flugmotoren bis hin zu ikonischen Sportwagen und Hochleistungs-Elektrofahrzeugen.",
+                t1: "1. Die Gründung von BMW — 1916",
+                "d1-a1": "Die Geschichte von BMW begann am 7. März 1916 in München, Deutschland.",
+                "d1-a2": "Es gibt jedoch eine interessante Tatsache: Ursprünglich baute BMW keine Autos. Das Unternehmen ging aus Betrieben hervor, die mit der Luftfahrt verbunden waren.",
+                "d1-a3": "Eine der Schlüsselfiguren in der Frühgeschichte von BMW war der Ingenieur Karl Rapp, der sich auf den Motorenbau spezialisierte. Eine weitere wichtige Persönlichkeit war der Flugzeugkonstrukteur Gustav Otto.",
+                "d1-a4": "1917 wurde die Rapp Motorenwerke in Bayerische Motoren Werke — BMW umbenannt.",
+                "d1-a5": "Wofür steht BMW?",
+                "d1-a6": "Bayerische Motoren Werke übersetzt sich aus dem Deutschen als „Bavarian Motor Works“.",
+                "d1-a7": "In den ersten Jahren spezialisierte sich das Unternehmen auf Flugmotoren, die während des Ersten Weltkriegs stark nachgefragt waren.",
+                "d1-a8": "Karl Rapp (1882–1962) — deutscher Ingenieur und Unternehmer, einer der Hauptgründer von Rapp Motorenwerke (die später in BMW umbenannt wurden). Ein Teil seines Namens und seiner Lebensjahre sind links sichtbar.",
+                "d1-a9": "Max Friz (1883–1966) — bedeutender Automobil- und Luftfahrtingenieur, Konstrukteur des legendären Flugmotors BMW IIIa.",
+                "d1-a10": "Franz Josef Popp (1886–1954) — erster Generaldirektor (Geschäftsführer) von BMW, der eine Schlüsselrolle bei dessen Gründung und Entwicklung spielte.",
+                "d1-a11": "Quelle: Offizielle BMW Group Historie.",
+
+                t2: "2. Das BMW Logo — 1917",
+                d2: "Das kreisrunde Logo erschien 1917 mit blauen und weißen Segmenten, die die bayerischen Landesfarben widerspiegeln. Entgegen dem Mythos eines sich drehenden Propellers war die Grundlage das bayerische Farbmuster.",
+                "d2-b1": "Das berühmte runde BMW-Logo entstand im Jahr 1917.",
+                "d2-b2": "Es besteht aus:",
+                "d2-b3": "• Einem schwarzen Außenring.",
+                "d2-b4": "• Den Buchstaben BMW.",
+                "d2-b5": "• Blau-weißen Segmenten.",
+                "d2-b6": "Die Farben Blau und Weiß sind mit der Flagge Bayerns verbunden, der deutschen Region, aus der das Unternehmen stammt.",
+                "d2-b7": "Es gibt den populären Glauben, dass das Logo einen drehenden Flugzeugpropeller darstellt. Diese Interpretation verbreitete sich Ende der 1920er Jahre durch Werbematerialien weit.",
+                "d2-b8": "Das ursprüngliche Design basierte jedoch auf einem runden Emblem mit den Farben Bayerns.",
+
+                t3: "3. Das erste BMW Motorrad — 1923",
+                d3: "Konstruiert von Max Friz, verfügte die legendäre BMW R 32 über einen Zweizylinder-Boxermotor und Kardanantrieb — Markenzeichen, die BMW Motorrad bis heute prägen.",
+                "d3-c1": "1923 stellte BMW sein erstes Motorrad vor, die BMW R 32.",
+                "d3-c2": "Das Motorrad wurde von dem Ingenieur Max Friz entwickelt.",
+                "d3-c3": "Es verfügte über einen Zweizylinder-Boxermotor und einen Kardanantrieb.",
+                "d3-c4": "Warum ist das wichtig?",
+                "d3-c5": "BMW stellt auch heute noch Motorräder her. Boxermotoren und Kardanantriebe sind zu charakteristischen Merkmalen vieler BMW Motorrad Modelle geworden.",
+                "d3-c6": "Dies markierte den Beginn der Entwicklung des Unternehmens nicht nur als Flugmotorenhersteller, sondern auch als Motorradproduzent.",
+
+                t4: "4. Automobilbau beginnt — 1928",
+                d4: "Durch die Übernahme der Fahrzeugfabrik Eisenach baute BMW den 3/15 Dixi. 1936 folgte der legendäre Sportwagen 328, der den Motorsport dominierte.",
+                "d4-d1": "Im Jahr 1928 trat BMW durch den Erwerb der Fahrzeugfabrik Eisenach in den Automobilmarkt ein.",
+                "d4-d2": "Zunächst stellte das Unternehmen Kleinwagen auf Basis des Austin Seven her.",
+                "d4-d3": "Eines seiner ersten Modelle war der BMW 3/15, auch bekannt als Dixi.",
+                "d4-d4": "1932 stellte BMW mit dem BMW 3/20 seine erste eigene Entwicklung vor.",
+                "d4-d5": "Im Jahr 1936 wurde dann der legendäre BMW 328 eingeführt.",
+                "d4-d6": "Es war ein leichtgewichtiger Sportwagen, der im Rennsport erhebliche Erfolge erzielte.",
+                "d4-d7": "BMW erarbeitete sich allmählich den Ruf eines Herstellers von Fahrzeugen, die technische Innovation, sportlichen Charakter und eindrucksvolle Leistung vereinten.",
+
+                t5: "5. Zweiter Weltkrieg & Krise — 1939–1950er",
+                d5: "Die Nachkriegszeit brachte schwere Herausforderungen. Geringe Verkaufszahlen brachten BMW Ende der 1950er Jahre an den Rand des Ruins.",
+                "d5-e1": "Während des Zweiten Weltkriegs stellte BMW aktiv Flugmotoren für die deutsche Militärluftfahrt her.",
+                "d5-e2": "Das Unternehmen nutzte auch Zwangsarbeit, einschließlich Häftlingen aus Konzentrationslagern. Dies bleibt eines der dunkelsten und tragischsten Kapitel seiner Geschichte.",
+                "d5-e3": "Nach Ende des Krieges standen die BMW-Werke vor schweren Schwierigkeiten. Einige Werksanlagen wurden demontiert und die Produktion wurde eingeschränkt.",
+                "d5-e4": "Das Unternehmen musste seinen Betrieb nahezu von Grund auf neu aufbauen.",
+                "d5-e5": "1948 nahm BMW mit der Einführung der BMW R 24 die Motorradproduktion wieder auf.",
+                "d5-e6": "1951 erschien der BMW 501 als erster Nachkriegs-Pkw des Unternehmens.",
+                "d5-e7": "Teure Autos verkauften sich jedoch nicht gut genug, und Ende der 1950er Jahre stand BMW kurz vor dem finanziellen Zusammenbruch.",
+
+                t6: "6. Rettung vor dem Bankrott — 1959",
+                d6: "Nachdem eine Daimler-Benz Übernahme 1959 abgelehnt wurde, rettete Industrieller Herbert Quandt BMW. Die 'Neue Klasse' ab 1961 brachte den Durchbruch.",
+                "d6-f1": "Ende der 1950er Jahre wurde die finanzielle Lage von BMW kritisch.",
+                "d6-f2": "Daimler-Benz schlug einen Plan zur Übernahme von BMW vor. Auf der Hauptversammlung am 9. Dezember 1959 wurde dieser Vorschlag jedoch abgelehnt.",
+                "d6-f3": "Der Industrielle Herbert Quandt spielte eine entscheidende Rolle bei der Rettung des Unternehmens, indem er seinen Anteil an BMW erhöhte und die weitere Entwicklung unterstützte.",
+                "d6-f4": "BMW begann daraufhin mit der Produktion erschwinglicherer und vielversprechenderer Fahrzeuge.",
+                "d6-f5": "Der eigentliche Wendepunkt war die Einführung der Modellreihe Neue Klasse.",
+                "d6-f6": "1961 wurde der BMW 1500 vorgestellt. Diese sportliche viertürige Limousine half dem Unternehmen, zu nachhaltigem Wachstum zurückzukehren.",
+                "d6-f7": "Diese Ära legte den Grundstein für die moderne Identität von BMW.",
+
+                t7: "7. Die Geburt von BMW M — 1972",
+                d7: "Die BMW Motorsport GmbH wurde 1972 gegründet und schuf Ikonen wie den 3.0 CSL, M1, M3 E30 und M5 E28 — die Verbindung aus Rennsport und Straße.",
+                "d7-g1": "Für Fans leistungsstarker BMW-Fahrzeuge ist dies einer der aufregendsten Momente in der Geschichte der Marke.",
+                "d7-g2": "1972 gründete BMW die BMW Motorsport GmbH, die später die Grundlage der heutigen BMW M GmbH bildete.",
+                "d7-g3": "Ihr ursprünglicher Zweck war es, Fahrzeuge für den Motorsport vorzubereiten.",
+                "d7-g4": "Eines ihrer berühmten Rennfahrzeuge war der BMW 3.0 CSL.",
+                "d7-g5": "1978 wurde der BMW M1 vorgestellt. Es war ein Mittelmotor-Sportwagen, der mit Rennsporttechnologie entwickelt wurde.",
+                "d7-g6": "Später wurden mehrere Modelle zu Legenden:",
+                "d7-g7": "• BMW M3 E30 — ein Sportwagen, der im Tourenwagensport berühmt wurde.",
+                "d7-g8": "• BMW M5 E28 — einer der Pioniere in der Kategorie der hochleistungsfähigen Sportlimousinen.",
+                "d7-g9": "• BMW M3 E46 — ein Modell, das viele Enthusiasten als eine der besten M3-Generationen ansehen.",
+                "d7-g10": "Die Hauptidee hinter BMW M ist es, Fahrzeuge zu schaffen, die für den Alltag geeignet sind und gleichzeitig die Technologie und den Charakter von Sportwagen bieten.",
+
+                t8: "8. Globale Premiummarke — 1980er–2000er",
+                d8: "Mit 3er, 5er und 7er expandierte BMW global, begründete 1999 mit dem X5 das SAV-Segment und übernahm MINI und Rolls-Royce.",
+                "d8-h1": "In den folgenden Jahrzehnten stärkte BMW seine Position auf dem globalen Automobilmarkt.",
+                "d8-h2": "Mehrere Modellfamilien wurden besonders wichtig.",
+                "d8-h3": "BMW 3er:",
+                "d8-h4": "Kompakte Sportlimousinen, die für ein begeisterndes Fahrerlebnis entwickelt wurden.",
+                "d8-h5": "BMW 5er:",
+                "d8-h6": "Business-Limousinen, die Komfort, Leistung und moderne Technologie verbinden.",
+                "d8-h7": "BMW 7er:",
+                "d8-h8": "Flaggschiff-Fahrzeuge mit Fokus auf Luxus und fortschrittliche Technik.",
+                "d8-h9": "BMW X5:",
+                "d8-h10": "1999 stellte BMW die erste Generation des X5 vor. Das Unternehmen nannte ihn ein Sports Activity Vehicle, das den Komfort eines Pkw mit den Fähigkeiten eines SUV verbindet.",
+                "d8-h11": "1994 übernahm BMW die britische Rover Group. Im Jahr 2000 verkaufte das Unternehmen den größten Teil der erworbenen Vermögenswerte, behielt jedoch die Marke MINI.",
+                "d8-h12": "1998 erwarb BMW die Rechte an der Marke Rolls-Royce für Automobil-Pkw. Die vollständige Kontrolle über Rolls-Royce Motor Cars ging Ende 2002 an BMW über.",
+                "d8-h13": "Heute umfasst die BMW Group die Marken BMW, MINI und Rolls-Royce sowie die Motorradsparte BMW Motorrad.",
+                "d8-h14": "Quelle: Offizielle Geschichte der BMW Group.",
+
+                t9: "9. Turbo- & Hybrid-Ära — 2000er–2020er",
+                d9: "Von V8-Kraftwerken wie M3 E92 bis hin zu Reihen-6er M4 G82 und Hybrid M5 G90 vereint BMW Turbo-Power mit Elektro-Innovationen.",
+                "d9-i1": "Im 21. Jahrhundert begann BMW mit der aktiven Entwicklung von Turbomotoren, elektronischen Steuerungssystemen und neuen Getriebetechnologien.",
+                "d9-i2": "Hier sind einige Beispiele:",
+                "d9-i3": "Modell Hauptmerkmal",
+                "d9-i4": "BMW M3 E92 — 4,0-Liter-V8-Saugmotor",
+                "d9-i5": "BMW M5 F10 — 4,4-Liter-V8-Biturbo-Motor",
+                "d9-i6": "BMW M4 G82 — Modernes Sportcoupé mit Reihensechszylindermotor",
+                "d9-i7": "BMW M5 G90 — M5 der neuen Generation mit Plug-in-Hybridantrieb",
+                "d9-i8": "Moderne M-Modelle sind deutlich leistungsstärker geworden als ihre Vorgänger. Gleichzeitig müssen Ingenieure nicht nur die Leistung, sondern auch Umweltvorschriften, Sicherheit und elektronische Systeme berücksichtigen.",
+                "d9-i9": "BMW entwickelt auch Elektrofahrzeuge, einschließlich der BMW i Familie.",
+
+                t10: "10. BMW Heute — 2025–2026",
+                d10: "Pionierarbeit in der nächsten Ära mit vollelektrischen Neue-Klasse-Architekturen wie dem BMW iX3 und High-Performance-Antrieben.",
+                "d10-j1": "Heute ist BMW in mehreren Bereichen tätig:",
+                "d10-j2": "• Benzin- und Dieselfahrzeuge.",
+                "d10-j3": "• Plug-in-Hybride.",
+                "d10-j4": "• Voll elektrische Fahrzeuge.",
+                "d10-j5": "• BMW M Performance-Fahrzeuge.",
+                "d10-j6": "• BMW Motorrad Motorräder.",
+                "d10-j7": "• Digitale Technologien und Fahrerassistenzsysteme.",
+                "d10-j8": "Im Jahr 2025 stellte BMW das erste Serienmodell seiner neuen Generation von Neue-Klasse-Fahrzeugen vor: den voll elektrischen BMW iX3.",
+                "d10-j9": "Dies war ein wichtiger Schritt in Richtung einer neuen Elektrofahrzeug-Architektur, aktualisierter Elektronik und moderner digitaler Systeme.",
+                "d10-j10": "Das Unternehmen zielt darauf ab, den traditionellen sportlichen Charakter seiner Fahrzeuge zu bewahren und gleichzeitig seine Technologie und seinen Fertigungsansatz zu transformieren.",
+                "d10-j11": "Weitere Informationen finden Sie auf der offiziellen Website der BMW Group.",
+
+                "facts-title": "5 Interessante Fakten über BMW",
+                "f1-title": "1. Luftfahrt-Wurzeln:", "f1-desc": "BMW begann lange vor dem Autobau mit Flugmotoren.",
+                "f2-title": "2. Beinahe-Kollaps (1959):", "f2-desc": "Herbert Quandt rettete BMW vor der Daimler-Übernahme.",
+                "f3-title": "3. Propeller-Mythos:", "f3-desc": "Das Logo zeigt bayerische Landesfarben, keinen Propeller.",
+                "f4-title": "4. Motorsport-Ursprung:", "f4-desc": "BMW M wurde für Siege im Rennsport gegründet.",
+                "f5-title": "5. Mehr als Autos:", "f5-desc": "BMW Motorrad führt ein reiches Erbe an Weltklasse-Motorrädern fort."
+            },
+            ru: {
+                "nav-about": "Über uns", "nav-models": "Modelle", "nav-specs": "Spezifikationen", "nav-eng": "Ingenieurwesen", "nav-contact": "Kontakt", "nav-author": "Über den Autor", "btn-contact": "INITIALIZE CONTACT",
+                subtitle: "История и Наследие",
+                "main-title": "История BMW: От 1916 года до наших дней",
+                "main-desc": "Исследуйте эволюцию баварского инженерного мастерства — от авиационных двигателей до культовых спортивных машин и высокопроизводительных электромобилей.",
+                t1: "1. Основание BMW — 1916",
+                "d1-a1": "История BMW началась 7 марта 1916 года в Мюнхене, Германия. ",
+                "d1-a2": "Однако есть интересный факт: изначально BMW не производила автомобили. Компания выросла из бизнеса, связанного с авиацией.",
+                "d1-a3": "Одной из ключевых фигур в ранней истории BMW был инженер Карл Рапп, специализировавшийся на производстве двигателей. Другой важной фигурой был авиаконструктор Густав Отто.",
+                "d1-a4": "В 1917 году компания Rapp Motorenwerke была переименована в Bayerische Motoren Werke — BMW.",
+                "d1-a5": "Что означает BMW?",
+                "d1-a6": "Bayerische Motoren Werke переводится с немецкого как «Баварские моторные заводы».",
+                "d1-a7": "В первые годы компания специализировалась на авиационных двигателях, которые пользовались большим спросом во время Первой мировой войны.",
+                "d1-a8": "Карл Рапп (1882–1962) — немецкий инженер и предприниматель, один из главных основателей компании Rapp Motorenwerke (позже переименованной в BMW). Часть его имени и годы жизни видны слева.",
+                "d1-a9": "Макс Фриц (1883–1966) — выдающийся автомобильный и авиационный инженер, конструктор легендарного авиадвигателя BMW IIIa.",
+                "d1-a10": "Франц Йозеф Попп (1886–1954) — первый генеральный директор (управляющий директор) BMW, сыгравший ключевую роль в её создании и развитии.",
+                "d1-a11": "Источник: Официальная история BMW Group.",
+
+                t2: "2. Логотип BMW — 1917",
+                d2: "Круглый логотип появился в 1917 году с синими и белыми сегментами, отражающими цвета баварского флага. Хотя широко распространено мнение, что это вращающийся самолетный пропеллер из рекламы 1920-х годов, его первоначальной основой была именно баварская палитра.",
+                "d2-b1": "Знаменитый круглый логотип BMW появился в 1917 году.",
+                "d2-b2": "Он состоит из:",
+                "d2-b3": "• Чёрного внешнего кольца.",
+                "d2-b4": "• Букв BMW.",
+                "d2-b5": "• Сине-белых секторов.",
+                "d2-b6": "Синий и белый цвета связаны с флагом Баварии — немецкого региона, где была основана компания.",
+                "d2-b7": "Существует популярное поверье, что логотип изображает вращающийся пропеллер самолёта. Эта трактовка получила широкое распространение благодаря рекламным материалам в конце 1920-х годов.",
+                "d2-b8": "Однако первоначальный дизайн был основан на круглой эмблеме с цветами Баварии.",
+
+                t3: "3. Первый мотоцикл BMW — 1923",
+                d3: "Спроектированный Максом Фрицем легендарный BMW R 32 был оснащен двухцилиндровым оппозитным двигателем и карданным приводом — фирменными чертами, которые определяют BMW Motorrad по сей день.",
+                "d3-c1": "В 1923 году компания BMW представила свой первый мотоцикл — BMW R 32.",
+                "d3-c2": "Мотоцикл был спроектирован инженером Максом Фрицем.",
+                "d3-c3": "Он оснащался двухцилиндровым оппозитным двигателем (бокс) и карданной передачей.",
+                "d3-c4": "Почему это важно?",
+                "d3-c5": "BMW продолжает выпускать мотоциклы и сегодня. Оппозитные двигатели и карданный привод стали визитной карточкой многих моделей BMW Motorrad.",
+                "d3-c6": "Это положило начало развитию компании не только как производителя авиационных двигателей, но и как производителя мотоциклов.",
+
+                t4: "4. Начало производства автомобилей — 1928",
+                d4: "Приобретя завод Fahrzeugfabrik Eisenach, BMW начала выпуск модели 3/15 Dixi. В 1936 году компания представила легкий спортивный родстер 328, доминировавший в автоспорте и заложивший фундамент спортивной ДНК бренда.",
+                "d4-d1": "В 1928 году компания BMW вышла на автомобильный рынок, приобретя автомобильный завод Fahrzeugfabrik Eisenach.",
+                "d4-d2": "Первоначально компания выпускала малолитражные автомобили на базе конструкции Austin Seven.",
+                "d4-d3": "Одной из её первых моделей стал BMW 3/15, также известный как Dixi.",
+                "d4-d4": "В 1932 году BMW представила собственную разработку — модель BMW 3/20.",
+                "d4-d5": "Затем, в 1936 году, был представлен легендарный BMW 328.",
+                "d4-d6": "Это был легкий спортивный автомобиль, добившийся значительных успехов в гоночных соревнованиях.",
+                "d4-d7": "Постепенно BMW завоевала репутацию производителя автомобилей, сочетающих в себе инженерные инновации, спортивный характер и впечатляющие технические характеристики.",
+
+                t5: "5. Вторая мировая война и кризис — 1939–1950-е",
+                d5: "Послевоенная перестройка принесла огромные трудности. Несмотря на запуск мотоцикла R 24 в 1948 году и седана 501 в 1951-м, низкие продажи роскошных авто поставили BMW на грань финансового краха в конце 1950-х.",
+                "d5-e1": "Во время Второй мировой войны BMW активно производила авиационные двигатели для немецкой военной авиации.",
+                "d5-e2": "Компания также использовала принудительный труд, включая узников концентрационных лагерей. Это остается одной из самых темных и трагических страниц в ее истории.",
+                "d5-e3": "После окончания войны заводы BMW столкнулись с серьезными трудностями. Часть заводского оборудования была демонтирована, а производство ограничено.",
+                "d5-e4": "Компании пришлось восстанавливать свою деятельность практически с нуля.",
+                "d5-e5": "В 1948 году BMW возобновила производство мотоциклов, представив модель BMW R 24.",
+                "d5-e6": "В 1951 году появился BMW 501 — первый послевоенный легковой автомобиль компании.",
+                "d5-e7": "Однако дорогие автомобили продавались недостаточно хорошо, и к концу 1950-х годов BMW оказалась на грани финансового краха.",
+
+                t6: "6. Спасение от банкротства — 1959",
+                d6: "Отклонив поглощение со стороны Daimler-Benz в 1959 году, промышленник Герберт Квандт спас BMW. Появление «Нового класса» (Neue Klasse) BMW 1500 в 1961 году обеспечило устойчивый рост и сформировало современный облик бренда.",
+                "d6-f1": "К концу 1950-х годов финансовое положение BMW стало критическим.",
+                "d6-f2": "Концерн Daimler-Benz предложил план по поглощению BMW. Однако на собрании акционеров 9 декабря 1959 года это предложение было отклонено.",
+                "d6-f3": "Промышленник Герберт Квандт сыграл решающую роль в спасении компании, увеличив свою долю в BMW и поддержав её дальнейшее развитие.",
+                "d6-f4": "После этого BMW начала выпускать более доступные и перспективные автомобили.",
+                "d6-f5": "Настоящим поворотным моментом стало появление серии Neue Klasse («Новый класс»).",
+                "d6-f6": "В 1961 году был представлен BMW 1500. Этот спортивный четырёхдверный седан помог компании вернуться к устойчивому росту.",
+                "d6-f7": "Эта эра заложила основу современной идентичности бренда BMW.",
+
+                t7: "7. Рождение подразделения BMW M — 1972",
+                d7: "Компания BMW Motorsport GmbH была основана в 1972 году, создав такие легендарные иконы, как 3.0 CSL, среднемоторный суперкар M1, M3 E30, M5 E28 и M3 E46, объединив трековые характеристики с повседневной пригодностью для дорог.",
+                "d7-g1": "Для поклонников мощных автомобилей BMW это один из самых захватывающих моментов в истории бренда.",
+                "d7-g2": "В 1972 году компания создала подразделение BMW Motorsport GmbH, которое позже стало основой современной BMW M GmbH.",
+                "d7-g3": "Его первоначальной целью была подготовка автомобилей к автоспортивным соревнованиям.",
+                "d7-g4": "Одним из знаменитых гоночных автомобилей подразделения стал BMW 3.0 CSL.",
+                "d7-g5": "В 1978 году был представлен BMW M1 — среднемоторный спортивный автомобиль, разработанный с использованием гоночных технологий.",
+                "d7-g6": "Позже легендами стали сразу несколько моделей:",
+                "d7-g7": "• BMW M3 E30 — спортивный автомобиль, прославившийся в кузовных гоночных сериях.",
+                "d7-g8": "• BMW M5 E28 — один из пионеров в категории высокопроизводительных спортивных седанов.",
+                "d7-g9": "• BMW M3 E46 — модель, которую многие энтузиасты считают одной из лучших поколений M3.",
+                "d7-g10": "Главная идея BMW M — создавать автомобили, подходящие для повседневных дорог, но при этом обладающие технологиями и характером спортивных машин.",
+
+                t8: "8. Глобальный премиум-бренд — 1980-е–2000-е",
+                d8: "Расширив линейку 3, 5 и 7 серий, BMW открыла класс SAV (спортивных активных автомобилей) с моделью X5 в 1999 году, а также приобрела MINI и Rolls-Royce, сформировав портфель современного концерна BMW Group.",
+                "d8-h1": "В последующие десятилетия BMW укрепила свои позиции на мировом автомобильном рынке.",
+                "d8-h2": "Особенно важными стали несколько семейств моделей.",
+                "d8-h3": "BMW 3 серии:",
+                "d8-h4": "Компактные спортивные седаны, созданные для получения удовольствия от вождения.",
+                "d8-h5": "BMW 5 серии:",
+                "d8-h6": "Бизнес-седаны, сочетающие в себе комфорт, динамику и современные технологии.",
+                "d8-h7": "BMW 7 серии:",
+                "d8-h8": "Флагманские автомобили, ориентированные на роскошь и передовые инженерные решения.",
+                "d8-h9": "BMW X5:",
+                "d8-h10": "В 1999 году BMW представила первое поколение X5. Компания назвала его Sports Activity Vehicle, объединив комфорт легкового автомобиля с возможностями внедорожника.",
+                "d8-h11": "В 1994 году BMW приобрела британскую группу Rover. В 2000 году компания продала большую часть активов, сохранив за собой бренд MINI.",
+                "d8-h12": "В 1998 году BMW приобрела права на бренд Rolls-Royce для легковых автомобилей. Полный контроль над Rolls-Royce Motor Cars перешел к BMW в конце 2002 года.",
+                "d8-h13": "Сегодня в состав BMW Group входят бренды BMW, MINI и Rolls-Royce, а также подразделение по производству мотоциклов BMW Motorrad.",
+                "d8-h14": "Источник: Официальная история BMW Group.",
+
+                t9: "9. Эра турбонаддува и гибридов — 2000-е–2020-е",
+                d9: "От мощных V8, таких как M3 E92 и M5 F10, до рядных 'шестерок' M4 G82 и гибридного M5 G90, BMW успешно объединяет высокопроизводительный наддув с инновациями электрических силовых установок.",
+                "d9-i1": "В XXI веке компания BMW начала активно разрабатывать турбированные двигатели, электронные системы управления и новые технологии трансмиссий.",
+                "d9-i2": "Вот несколько примеров:",
+                "d9-i3": "Модель Ключевая особенность",
+                "d9-i4": "BMW M3 E92 — Атмосферный 4,0-литровый двигатель V8",
+                "d9-i5": "BMW M5 F10 — Турбированный 4,4-литровый двигатель V8",
+                "d9-i6": "BMW M4 G82 — Современное спортивное купе с рядным шестицилиндровым двигателем",
+                "d9-i7": "BMW M5 G90 — M5 нового поколения с подзаряжаемой гибридной силовой установкой (Plug-in Hybrid)",
+                "d9-i8": "Современные модели M стали значительно мощнее своих предшественников. В то же время инженерам приходится учитывать не только динамику, но и экологические нормы, безопасность и электронные системы.",
+                "d9-i9": "BMW также активно развивает направление электромобилей, включая семейство BMW i.",
+
+                t10: "10. BMW сегодня — 2025–2026",
+                d10: "Пионер новой эры с полностью электрическими архитектурами Neue Klasse, такими как BMW iX3, передовой телеметрией и концептами высокопроизводительных электроприводов.",
+                "d10-j1": "Сегодня компания BMW работает в нескольких направлениях:",
+                "d10-j2": "• Бензиновые и дизельные автомобили.",
+                "d10-j3": "• Подзаряжаемые гибриды (Plug-in Hybrid).",
+                "d10-j4": "• Полностью электрические автомобили.",
+                "d10-j5": "• Высокопроизводительные автомобили BMW M.",
+                "d10-j6": "• Мотоциклы BMW Motorrad.",
+                "d10-j7": "• Цифровые технологии и системы помощи водителю.",
+                "d10-j8": "В 2025 году BMW представила первую серийную модель нового поколения Neue Klasse — полностью электрический BMW iX3.",
+                "d10-j9": "Это стало важным шагом к новой архитектуре электромобилей, обновлённой электронике и современным цифровым системам.",
+                "d10-j10": "Компания стремится сохранить традиционный спортивный характер своих автомобилей, одновременно трансформируя свои технологии и подход к производству.",
+                "d10-j11": "Для получения дополнительной информации посетите официальный сайт BMW Group.",
+
+                "facts-title": "5 интересных фактов о BMW",
+                "f1-title": "1. Авиационные корни:", "f1-desc": "BMW начинала с авиационных двигателей задолго до производства автомобилей.",
+                "f2-title": "2. Близость к краху (1959):", "f2-desc": "Герберт Квандт спас BMW от поглощения со стороны Daimler-Benz.",
+                "f3-title": "3. Миф о пропеллере:", "f3-desc": "Круглый логотип символизирует цвета баварского флага, а не пропеллер.",
+                "f4-title": "4. Истоки автоспорта:", "f4-desc": "Подразделение BMW M было создано для побед в чемпионских гонках.",
+                "f5-title": "5. Больше, чем авто:", "f5-desc": "BMW Motorrad продолжает богатейшее наследие мотоциклов мирового класса."
+            }
+        };
+
+        function setLanguage(lang) {
+            if (!translations[lang]) {
+                console.error("Перевод не найден:", lang);
+                return;
+            }
+
+            // Меняем язык страницы
+            document.documentElement.lang = lang;
+
+            // Переключаем оформление кнопок
+            ['en', 'de', 'ru'].forEach(language => {
+                const button = document.getElementById('lang-' + language);
+
+                if (button) {
+                    button.classList.toggle('bg-blue-600', language === lang);
+                    button.classList.toggle('text-white', language === lang);
+                    button.classList.toggle('font-bold', language === lang);
+                    button.classList.toggle('text-gray-400', language !== lang);
+                }
+            });
+
+            // Переводим текст на странице
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+
+                // // Пока пропускаем подробные исторические абзацы
+                // if (/^d\d+$/.test(key)) return;
+
+                const translation = translations[lang][key];
+
+                if (translation !== undefined) {
+                    element.textContent = translation;
+                }
+            });
+
+            console.log('Язык переключён:', lang);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const sideDrawer = document.getElementById('bmw-side-drawer');
+            const sideOpenBtn = document.getElementById('side-nav-open');
+
+            if (sideDrawer && sideOpenBtn) {
+                sideOpenBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    sideDrawer.classList.toggle('is-open');
+                });
+
+                // Закрытие при клике по ссылке внутри бокового меню
+                sideDrawer.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        sideDrawer.classList.remove('is-open');
+                    });
+                });
+
+                // Закрытие при клике мимо меню
+                document.addEventListener('click', (e) => {
+                    if (!sideDrawer.contains(e.target) && !sideOpenBtn.contains(e.target)) {
+                        sideDrawer.classList.remove('is-open');
+                    }
+                });
+
+                // Закрытие по клавише Escape
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape') {
+                        sideDrawer.classList.remove('is-open');
+                    }
+                });
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

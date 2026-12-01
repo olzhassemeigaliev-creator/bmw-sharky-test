@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specifications | BMW M D-Power Sharky</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="BMWSharky001.css">
+    <!-- <link rel="stylesheet" href="Specification.css"> -->
+    <script src="BMWSharky001.js" defer></script>
+</head>
+
+<body class="bg-carbon text-gray-100 font-sans antialiased selection:bg-blue-600 selection:text-white">
+    <header class="fixed top-0 left-0 w-full z-50 bg-carbon/80 backdrop-blur-md border-b border-gray-800/60">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+            <button id="side-nav-open" type="button" aria-label="Открыть боковое меню"
+                class="w-9 h-9 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white transition-colors shrink-0">
+                <i class="fa-solid fa-bars text-sm"></i>
+            </button>
+
+            <a href="BMWSharky001.html" class="flex items-center gap-3 shrink-0">
+                <svg class="w-9 h-9 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="48" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                    <circle cx="50" cy="50" r="32" fill="#000000" stroke="#FFFFFF" stroke-width="2" />
+                    <path d="M50 18 A32 32 0 0 1 82 50 L50 50 Z" fill="#0066B1" />
+                    <path d="M82 50 A32 32 0 0 1 50 82 L50 50 Z" fill="#FFFFFF" />
+                    <path d="M50 82 A32 32 0 0 1 18 50 L50 50 Z" fill="#0066B1" />
+                    <path d="M18 50 A32 32 0 0 1 50 18 L50 50 Z" fill="#FFFFFF" />
+                    <text x="32" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                        font-family="Arial, sans-serif">B</text>
+                    <text x="46" y="11" fill="#FFFFFF" font-size="10" font-weight="bold"
+                        font-family="Arial, sans-serif">M</text>
+                    <text x="61" y="14" fill="#FFFFFF" font-size="10" font-weight="bold"
+                        font-family="Arial, sans-serif">W</text>
+                </svg>
+                <div class="flex flex-col">
+                    <span class="text-[13px] font-extrabold leading-tight tracking-wide text-white whitespace-nowrap">
+                        Project: BMW M D-Power Sharky
+                    </span>
+                    <span class="text-blue-400 text-[11px] font-mono font-normal leading-tight whitespace-nowrap">
+                        Engineering concept by Olzhas Semeygaliev
+                    </span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="BMWSharky001.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Home</a>
+                <a href="Aboutus.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About us</a>
+                <a href="Models.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Models</a>
+                <a href="Specification.html"
+                    class="nav-active text-blue-400 font-semibold transition-colors whitespace-nowrap">Specifications</a>
+                <a href="Engineering.html"
+                    class="hover:text-blue-400 transition-colors whitespace-nowrap">Engineering</a>
+                <a href="Contact.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">Contact</a>
+                <a href="About the author.html" class="hover:text-blue-400 transition-colors whitespace-nowrap">About
+                    the author</a>
+            </nav>
+
+            <div class="flex items-center gap-3 shrink-0">
+                <div
+                    class="flex items-center bg-carbon-card border border-gray-800 rounded p-1 text-xs font-mono shrink-0">
+                    <button id="lang-en" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded bg-blue-600 text-white font-bold shrink-0">EN</button>
+                    <button id="lang-de" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">DE</button>
+                    <button id="lang-ru" type="button"
+                        class="w-8 h-6 flex items-center justify-center rounded text-gray-400 hover:text-white shrink-0">RU</button>
+                </div>
+                <a href="Contact.html"
+                    class="hidden md:inline-flex items-center justify-center h-10 px-4 text-xs font-bold uppercase tracking-wider bg-blue-600 hover:bg-blue-500 text-white rounded whitespace-nowrap shrink-0">
+                    Initialize Contact
+                </a>
+                <button id="music-toggle" type="button"
+                    class="w-10 h-10 flex items-center justify-center rounded-lg border border-blue-500/40 text-blue-400 hover:bg-blue-600 hover:text-white shrink-0"
+                    aria-label="Включить музыку">
+                    <i id="music-icon" class="fa-solid fa-bolt text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="side-nav-backdrop" class="bmw-side-backdrop hidden" aria-hidden="true"></div>
+        <aside id="bmw-side-drawer" class="bmw-side-drawer" aria-label="Боковая навигация">
+            <nav class="bmw-side-drawer__list">
+                <a href="BMWSharky001.html" class="bmw-side-drawer__link">Home</a>
+                <a href="Aboutus.html" class="bmw-side-drawer__link">About us</a>
+                <a href="Models.html" class="bmw-side-drawer__link">Models</a>
+                <a href="Specification.html" class="bmw-side-drawer__link">Specifications</a>
+                <a href="Engineering.html" class="bmw-side-drawer__link">Engineering</a>
+                <a href="Contact.html" class="bmw-side-drawer__link">Contact</a>
+                <a href="About the author.html" class="bmw-side-drawer__link">About the author</a>
+            </nav>
+        </aside>
+    </header>
+
+    <main class="pt-32 pb-20 max-w-7xl mx-auto px-6">
+        <span class="text-blue-500 text-xs font-mono uppercase tracking-widest block mb-2">TECHNICAL DATA</span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-white mb-6">Specifications</h1>
+        <p class="text-gray-400 max-w-3xl text-base leading-relaxed">
+            BMW M D-Power Sharky — Base Series, GT Series and Le Mans Series performance specifications.
+        </p>
+    </main>
+</body>
+
+</html>
